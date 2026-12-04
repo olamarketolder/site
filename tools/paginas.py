@@ -1,6 +1,6 @@
-"""Gera servicos.html, abordagem.html e sobre.html a partir de index.html e de tools/partes.py.
+"""Gera servicos.html, ferramentas.html, abordagem.html e sobre.html a partir de index.html e de tools/partes.py.
 Correr na raiz do repositório: python3 tools/paginas.py
-Atenção: reescreve essas três páginas por inteiro (alterações feitas à mão nelas perdem-se)."""
+Atenção: reescreve essas quatro páginas por inteiro (alterações feitas à mão nelas perdem-se)."""
 import sys,re
 sys.path.insert(0,__import__('os').path.dirname(__file__))
 from partes import *
@@ -18,9 +18,9 @@ def topo_pg(rot,h1,lead):
   </div>
 </header>
 '''
-def pagina(nome,titulo,desc,url,atual,rot,h1,lead,corpo):
-    html=(head(titulo,desc,url)+'<body class="so-pg">\n<script>document.documentElement.classList.add(\'js\')</script>\n\n'
-          +SIMBOLO+'\n'+cabecalho()+'\n'+topo_pg(rot,h1,lead)+'\n'+separadores(atual)+'\n<main id="conteudo">\n\n'+corpo+'\n'+CTA+'\n</main>\n\n'+RODAPE+'\n'+FIM)
+def pagina(nome,titulo,desc,url,atual,rot,h1,lead,corpo,css='',js=''):
+    html=(head(titulo,desc,url,css)+'<body class="so-pg">\n<script>document.documentElement.classList.add(\'js\')</script>\n\n'
+          +SIMBOLO+'\n'+cabecalho()+'\n'+topo_pg(rot,h1,lead)+'\n'+separadores(atual)+'\n<main id="conteudo">\n\n'+corpo+'\n'+CTA+'\n</main>\n\n'+RODAPE+'\n'+js+FIM)
     open(nome,'w',encoding='utf-8').write(html)
 
 # ---------- SERVIÇOS ----------
@@ -44,6 +44,13 @@ servicos=f'''<section aria-labelledby="t-planos">
     {nota}
 
     {extras}
+
+    <div class="extras-t rv"><h3>Ferramentas para o seu negócio</h3><p>Feitas à medida, com uma pequena mensalidade.</p></div>
+    <ul class="carta rv">
+      <li><a href="ferramentas.html#orcamentos"><span>Software de orçamentos</span><b><!-- PREÇO: a confirmar pelo dono -->desde 300 € + 25 €/mês</b></a></li>
+      <li><a href="pedido.html#agendamento"><span>Agendamento online</span><b>50 € + 20 €/mês</b></a></li>
+    </ul>
+    <p class="mais rv"><a href="ferramentas.html#demo">Experimentar a demonstração de orçamentos <span aria-hidden="true">→</span></a></p>
   </div>
 </section>
 
@@ -201,4 +208,11 @@ pagina('sobre.html','Sobre · Marketolder',
   'Marketing para pequenos negócios em Braga, feito por quem o estudou a sério: licenciatura em Marketing, prémios de mérito como melhor aluno e mais de 200 horas de formação em marketing digital.',
   'sobre.html','sobre','Sobre','Marketing feito por quem <em>o estudou a sério.</em>',
   'Sobriedade, método e proximidade, ao serviço de negócios que querem ser bem tratados.',sobre)
+# ---------- FERRAMENTAS ----------
+fcorpo=open('tools/ferramentas_corpo.html',encoding='utf-8').read()
+pagina('ferramentas.html','Ferramentas para o seu negócio · Marketolder',
+  'Software de orçamentos, agendamento online e outras ferramentas à medida para pequenos negócios em Braga. Experimente a demonstração: um orçamento pronto em dois minutos.',
+  'ferramentas.html','ferramentas','Ferramentas','Ferramentas para o seu <em>negócio.</em>',
+  'Pequenas ferramentas feitas à medida para as tarefas que lhe roubam tempo: orçamentos, marcações e o que mais fizer falta. Simples de usar, no computador ou no telemóvel.',
+  fcorpo,css='<link rel="stylesheet" href="assets/ferramentas.css">\n',js='<script src="assets/orcamento.js" defer></script>\n')
 print('ok')

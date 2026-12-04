@@ -441,3 +441,40 @@ footer a:hover{color:var(--marfim)}
   .fundador .w{grid-template-columns:1fr;gap:44px}
   .retrato{max-width:340px;margin-right:14px}
 }
+
+/* Ferramentas (página inicial): texto + proposta em miniatura da Três Anéis (exemplo fictício) */
+.ferr-ini{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.95fr);gap:clamp(40px,7vw,110px);align-items:center}
+.ferr-ini h2{margin:22px 0 24px}
+.carta-1{columns:1;margin-top:34px;max-width:30em}
+.mini-prop{--nog:#4A3426;--mel:#9C7342;display:block;position:relative;background:#FFFDF9;color:#2A221C;padding:30px 28px 26px;text-decoration:none;font-size:13px;line-height:1.45;box-shadow:0 1px 2px rgba(0,0,0,.06),0 40px 70px -40px rgba(74,52,38,.55);rotate:1.2deg;transition:rotate .6s var(--ease),translate .6s var(--ease)}
+.mini-prop::before{content:"";position:absolute;left:0;right:0;top:0;height:4px;background:var(--nog)}
+.mini-prop:hover{rotate:0deg;translate:0 -4px}
+.mini-prop i{font-style:normal}
+.mp-selo{position:absolute;top:-13px;right:22px;background:var(--verde);color:var(--camel-claro);font-size:10px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;padding:6px 10px}
+.mp-cab{display:flex;justify-content:space-between;align-items:flex-start;gap:14px;padding-bottom:16px;margin-bottom:6px;border-bottom:1px solid rgba(74,52,38,.18)}
+.mp-marca{display:flex;align-items:center;gap:10px;color:var(--nog)}
+.mp-marca svg{width:36px;height:36px;flex:none}
+.mp-marca b{display:block;font-family:var(--serif);font-weight:600;font-size:18px;letter-spacing:.16em;line-height:1}
+.mp-marca i{display:block;font-size:8.5px;letter-spacing:.3em;color:var(--mel);font-weight:600;margin-top:5px}
+.mp-tt{font-family:var(--serif);font-size:17px;font-weight:600;color:var(--nog);text-align:right;line-height:1.1}
+.mp-tt i{display:block;font:400 11px var(--sans);color:#7A6E62;margin-top:4px}
+.mp-l{display:flex;justify-content:space-between;align-items:baseline;gap:14px;padding:9px 0;border-bottom:1px solid rgba(74,52,38,.12)}
+.mp-l i{display:block;font-size:11px;color:#8A7E72}
+.mp-l b{font-weight:500;white-space:nowrap;font-variant-numeric:tabular-nums}
+.mp-tot{display:flex;justify-content:space-between;align-items:baseline;margin-top:14px;padding-top:12px;border-top:1px solid var(--nog);color:var(--nog)}
+.mp-tot span{font-size:10px;font-weight:600;letter-spacing:.2em;text-transform:uppercase}
+.mp-tot b{font-family:var(--serif);font-size:32px;font-weight:600;line-height:1;font-variant-numeric:lining-nums tabular-nums}
+@media (prefers-reduced-motion:no-preference){
+  .js .mini-prop.rv{transition:opacity 1s var(--ease),transform 1s var(--ease),rotate .6s var(--ease),translate .6s var(--ease)}
+  .js .mini-prop .mp-l,.js .mini-prop .mp-tot{opacity:0;transform:translateY(6px);transition:opacity .6s var(--ease),transform .6s var(--ease)}
+  .js .mini-prop.in .mp-l{opacity:1;transform:none;transition-delay:calc(.35s + var(--i)*.16s)}
+  .js .mini-prop.in .mp-tot{opacity:1;transform:none;transition-delay:1.3s}
+}
+@media (max-width:900px){
+  .ferr-ini{grid-template-columns:1fr;gap:56px}
+}
+@media (max-width:420px){
+  .mini-prop{padding:26px 18px 22px}
+  .mp-cab{flex-direction:column}
+  .mp-tt{text-align:left}
+}

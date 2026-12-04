@@ -118,6 +118,7 @@ input:focus,select:focus,textarea:focus{outline:none;border-color:var(--verde);b
     <li><a href="./"><span class="n" aria-hidden="true"></span><span class="t">Início</span></a></li>
     <li><a href="abordagem.html"><span class="n" aria-hidden="true"></span><span class="t">Abordagem</span></a></li>
     <li><a href="servicos.html"><span class="n" aria-hidden="true"></span><span class="t">Serviços</span></a></li>
+    <li><a href="ferramentas.html"><span class="n" aria-hidden="true"></span><span class="t">Ferramentas</span></a></li>
     <li><a href="sobre.html"><span class="n" aria-hidden="true"></span><span class="t">Sobre</span></a></li>
     <li><a href="pedido.html" aria-current="page"><span class="n" aria-hidden="true"></span><span class="t">Contacto</span></a></li>
     <li class="indicador" aria-hidden="true"></li>
@@ -179,7 +180,11 @@ input:focus,select:focus,textarea:focus{outline:none;border-color:var(--verde);b
               <option value="menu-qr">Menu digital com QR · 25 €</option>
               <option value="whatsapp">WhatsApp Business configurado · 30 €</option>
               <option value="newsletter">Newsletter mensal · 20 €/mês</option>
+            </optgroup>
+            <optgroup label="Ferramentas para o seu negócio">
+              <option value="orcamentos">Software de orçamentos · desde 300 € + 25 €/mês</option>
               <option value="agendamento">Agendamento online · 50 € + 20 €/mês</option>
+              <option value="ferramenta">Outra ferramenta à medida</option>
             </optgroup>
             <optgroup label="Outro">
               <option value="duvida" selected>Ainda não sei, quero uma sugestão</option>
@@ -267,7 +272,9 @@ input:focus,select:focus,textarea:focus{outline:none;border-color:var(--verde);b
     'menu-qr':{tag:'Extra',nome:'Menu digital com QR',preco:'25 €'},
     'whatsapp':{tag:'Extra',nome:'WhatsApp Business configurado',preco:'30 €'},
     'newsletter':{tag:'Extra',nome:'Newsletter mensal',preco:'20 €/mês'},
-    'agendamento':{tag:'Extra',nome:'Agendamento online',preco:'50 € + 20 €/mês'},
+    'orcamentos':{tag:'Ferramenta',nome:'Software de orçamentos',preco:'desde 300 € + 25 €/mês',itens:['Feito com os seus produtos e preços','Propostas com a sua imagem, em PDF','No computador ou no telemóvel','Alojamento, atualizações e apoio na mensalidade']},
+    'agendamento':{tag:'Ferramenta',nome:'Agendamento online',preco:'50 € + 20 €/mês'},
+    'ferramenta':{tag:'Ferramenta',nome:'Ferramenta à medida',preco:'',ajuda:'Conte-nos que tarefa lhe rouba tempo e como a faz hoje. Respondemos com uma proposta, sem compromisso.'},
     'duvida':{tag:'A sua escolha',nome:'Ainda não sei',preco:'',ajuda:'Sem problema. Conte-nos um pouco sobre o seu negócio e sugerimos o que faz sentido.'}
   };
   var $=function(id){return document.getElementById(id)};

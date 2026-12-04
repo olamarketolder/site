@@ -1,0 +1,209 @@
+<!-- Símbolo da Três Anéis (carpintaria fictícia, a mesma do Reel do logótipo): três anéis e um corte limpo -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="tres-aneis" viewBox="0 0 64 64">
+    <g fill="none" stroke="currentColor" stroke-width="3">
+      <path d="M39.73 27.38A9 9 0 1 1 36.62 24.27"/>
+      <path d="M45.83 21.28A17.5 17.5 0 1 1 42.72 18.17"/>
+      <path d="M52.23 14.88A26.5 26.5 0 1 1 49.12 11.77"/>
+    </g>
+  </symbol>
+</svg>
+
+<section id="orcamentos" aria-labelledby="t-orc">
+  <div class="w">
+    <div class="duas">
+      <div class="cab rv">
+        <p class="rot">Software de orçamentos</p>
+        <h2 id="t-orc">O orçamento pronto <em>em dois minutos.</em></h2>
+      </div>
+      <div class="texto rv">
+        <p>Os seus produtos e preços ficam guardados numa tabela. Escolhe as medidas e as opções, e a proposta sai com a sua imagem, as contas feitas e pronta a enviar ao cliente.</p>
+        <p>Quando um preço muda, altera-o uma vez. Todos os orçamentos seguintes saem certos.</p>
+      </div>
+    </div>
+
+    <ul class="ganhos">
+      <li class="rv"><h3>Os seus preços</h3><p>Feito com o seu preçário, os seus produtos e a sua maneira de orçamentar.</p></li>
+      <li class="rv"><h3>A sua imagem</h3><p>Propostas com o seu logótipo e os seus dados, prontas a guardar em PDF.</p></li>
+      <li class="rv"><h3>Contas certas</h3><p>Medidas, opções, deslocação e IVA calculados sem enganos.</p></li>
+      <li class="rv"><h3>Onde estiver</h3><p>No computador da oficina ou no telemóvel, em casa do cliente.</p></li>
+    </ul>
+
+    <!-- DEMONSTRAÇÃO: empresa e preços fictícios -->
+    <div class="demo rv" id="demo">
+      <div class="demo-cab">
+        <div class="demo-app"><svg class="ta-simb" aria-hidden="true"><use href="#tres-aneis"/></svg><span><span class="so-gr">Orçamentos · </span><b>Três Anéis</b></span></div>
+        <span class="demo-selo">Exemplo ilustrativo</span>
+      </div>
+      <div class="demo-sep" role="tablist" aria-label="Ferramenta de orçamentos">
+        <button type="button" role="tab" id="tab-novo" aria-selected="true" aria-controls="pn-novo">Novo orçamento</button>
+        <button type="button" role="tab" id="tab-precos" aria-selected="false" aria-controls="pn-precos" tabindex="-1">Tabela de preços<span class="cont" id="cont-mud" hidden></span></button>
+      </div>
+
+      <div class="demo-corpo">
+        <div class="demo-esq">
+          <!-- Novo orçamento -->
+          <form role="tabpanel" id="pn-novo" aria-labelledby="tab-novo" onsubmit="return false">
+            <fieldset>
+              <legend>Cliente</legend>
+              <div class="d-linha">
+                <div class="d-campo"><label for="d-nome">Nome</label><input type="text" id="d-nome" value="Ana Martins" autocomplete="off"></div>
+                <div class="d-campo"><label for="d-zona">Morada da obra</label>
+                  <select id="d-zona"><option value="braga">Concelho de Braga</option><option value="distrito">Resto do distrito</option></select></div>
+              </div>
+            </fieldset>
+
+            <fieldset>
+              <legend>Roupeiro por medida</legend>
+              <div class="d-medida">
+                <div class="topo-m"><label class="d-rot" for="d-larg">Largura</label><output id="o-larg" for="d-larg">240<small>cm</small></output></div>
+                <input type="range" id="d-larg" min="100" max="400" step="10" value="240">
+              </div>
+              <div class="d-medida">
+                <div class="topo-m"><label class="d-rot" for="d-alt">Altura</label><output id="o-alt" for="d-alt">250<small>cm</small></output></div>
+                <input type="range" id="d-alt" min="200" max="280" step="5" value="250">
+              </div>
+              <p class="d-fixo">Profundidade: 60 cm</p>
+            </fieldset>
+
+            <fieldset>
+              <legend>Portas</legend>
+              <div class="d-seg">
+                <label><input type="radio" name="portas" value="batente" checked><span>De batente</span></label>
+                <label><input type="radio" name="portas" value="correr"><span>De correr</span></label>
+              </div>
+            </fieldset>
+
+            <fieldset>
+              <legend>Acabamento</legend>
+              <div class="d-acab">
+                <label><input type="radio" name="acab" value="mel" checked><span class="amostra am-mel" aria-hidden="true"></span><span>Melamina branca</span><span class="preco-m" data-preco="mel"></span></label>
+                <label><input type="radio" name="acab" value="lac"><span class="amostra am-lac" aria-hidden="true"></span><span>Lacado mate</span><span class="preco-m" data-preco="lac"></span></label>
+                <label><input type="radio" name="acab" value="car"><span class="amostra am-car" aria-hidden="true"></span><span>Folha de carvalho</span><span class="preco-m" data-preco="car"></span></label>
+              </div>
+            </fieldset>
+
+            <fieldset>
+              <legend>Interior</legend>
+              <div class="d-opc">
+                <div><span id="r-gav">Gavetas</span>
+                  <div class="passo-n" role="group" aria-labelledby="r-gav"><button type="button" id="gav-menos" aria-label="Menos uma gaveta">−</button><output id="d-gav" aria-live="polite">2</output><button type="button" id="gav-mais" aria-label="Mais uma gaveta">+</button></div></div>
+                <label class="d-check"><span>Sapateira extraível</span><input type="checkbox" id="d-sap"></label>
+                <label class="d-check"><span>Iluminação LED com sensor</span><input type="checkbox" id="d-led" checked></label>
+              </div>
+            </fieldset>
+          </form>
+
+          <!-- Tabela de preços -->
+          <div role="tabpanel" id="pn-precos" aria-labelledby="tab-precos" hidden>
+            <p class="d-precos-int">É aqui que o dono do negócio guarda os preços. Experimente mudar um: a proposta acompanha logo.</p>
+            <table class="d-tab">
+              <thead><tr><th scope="col">Artigo</th><th scope="col">Preço</th></tr></thead>
+              <tbody id="d-tab-corpo"></tbody>
+            </table>
+            <div class="d-precos-acoes"><span>Valores sem IVA.</span><button type="button" class="d-repor" id="d-repor">Repor preços</button></div>
+          </div>
+        </div>
+
+        <div class="demo-dir" id="d-dir">
+          <article class="proposta" id="proposta" aria-label="Proposta de orçamento gerada">
+            <header class="pr-cab">
+              <div class="pr-marca">
+                <svg class="ta-simb" aria-hidden="true"><use href="#tres-aneis"/></svg>
+                <div><div class="nm">TRÊS ANÉIS</div><div class="sub">CARPINTARIA · BRAGA</div></div>
+              </div>
+              <div class="pr-doc">
+                <div class="tt">Proposta de orçamento</div>
+                <dl><dt>N.º</dt><dd>2026/0147</dd><dt>Data</dt><dd id="p-data"></dd><dt>Válida até</dt><dd id="p-val"></dd></dl>
+              </div>
+            </header>
+            <div class="pr-para">
+              <div>Para<b id="p-cli">Ana Martins</b></div>
+              <div style="text-align:right">Obra<b id="p-zona">Concelho de Braga</b></div>
+            </div>
+            <table class="pr-tab">
+              <thead><tr><th scope="col">Descrição</th><th scope="col">Qtd.</th><th scope="col">Preço</th><th scope="col">Total</th></tr></thead>
+              <tbody id="p-linhas"></tbody>
+            </table>
+            <div class="pr-tot">
+              <div><span>Subtotal</span><span id="p-sub"></span></div>
+              <div><span id="p-iva-t">IVA (23%)</span><span id="p-iva"></span></div>
+              <div class="fim"><span>Total</span><b id="p-tot" aria-live="polite"></b></div>
+            </div>
+            <div class="pr-cond">
+              <h4>Condições</h4>
+              <ul>
+                <li>Medidas confirmadas em visita técnica, sem custo.</li>
+                <li>Execução em 4 a 5 semanas após adjudicação.</li>
+                <li>Pagamento: 40% na adjudicação e o restante após a montagem.</li>
+              </ul>
+            </div>
+            <div class="pr-rod"><span>Três Anéis, Carpintaria · Braga</span><span class="ex">Exemplo ilustrativo · empresa e preços fictícios</span></div>
+          </article>
+          <div class="pr-acoes">
+            <button type="button" class="btn" id="d-pdf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-4-4m4 4 4-4M5 21h14"/></svg>Guardar em PDF</button>
+            <a class="btn alt" id="d-wa" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19z"/></svg>Enviar por WhatsApp</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="demo-total-m" id="d-barra" aria-hidden="true">
+        <div><span>Total com IVA</span><b id="m-tot"></b></div>
+        <a href="#proposta" tabindex="-1">Ver proposta ↓</a>
+      </div>
+    </div>
+    <p class="demo-nota rv">A Três Anéis é uma carpintaria inventada e os preços são fictícios. No seu negócio, a ferramenta é feita com os seus produtos, os seus preços e a sua imagem.</p>
+  </div>
+</section>
+
+<section class="verde" aria-labelledby="t-outras">
+  <div class="w duas">
+    <div class="cab rv">
+      <p class="rot">Ferramentas e preços</p>
+      <h2 id="t-outras">Cada negócio tem a sua <em>tarefa repetida.</em></h2>
+      <p class="lead" style="color:rgba(243,238,226,.8)">Se perde tempo todas as semanas com a mesma coisa, é provável que uma ferramenta simples resolva. Conte-nos como faz hoje.</p>
+    </div>
+    <ul class="ferr-lista rv">
+      <li><h3>Software de orçamentos</h3><p>Propostas com os seus preços e a sua imagem, em minutos, no computador ou no telemóvel.</p><p class="pv"><!-- PREÇO: a confirmar pelo dono -->desde 300 € + 25 €/mês</p></li>
+      <li><h3>Agendamento online</h3><p>Os clientes marcam sozinhos, a qualquer hora, e recebe as marcações organizadas.</p><p class="pv">50 € + 20 €/mês · incluído no Crescimento</p></li>
+      <li><h3>À medida</h3><p>Registos, listas, pedidos, fichas de clientes. Diga-nos o que lhe rouba tempo e vemos o que faz sentido.</p><p class="pv">Proposta sem compromisso</p></li>
+    </ul>
+  </div>
+</section>
+
+<section aria-labelledby="t-como-f">
+  <div class="w">
+    <div class="cab rv">
+      <p class="rot">Como funciona</p>
+      <h2 id="t-como-f">Feito consigo, <em>à medida do seu dia.</em></h2>
+    </div>
+    <ol class="passos-d">
+      <li class="rv"><span class="num" aria-hidden="true">I</span>
+        <div><h3>Conversa</h3><p>Mostra-nos como faz hoje: as folhas, as contas, os passos. Percebemos o que pode ser mais simples.</p></div>
+        <ul class="lista plano-lista"><li>Sem compromisso</li><li>Resposta em 24 horas</li></ul></li>
+      <li class="rv"><span class="num" aria-hidden="true">II</span>
+        <div><h3>Construção</h3><p>Fazemos a ferramenta com os seus dados e a sua imagem, e afinamo-la consigo antes de a começar a usar.</p></div>
+        <ul class="lista plano-lista"><li>Os seus produtos e preços</li><li>O seu logótipo e os seus dados</li><li>Testada consigo</li></ul></li>
+      <li class="rv"><span class="num" aria-hidden="true">III</span>
+        <div><h3>Utilização</h3><p>Usa-a no computador ou no telemóvel, sem instalar nada. A mensalidade mantém tudo a funcionar.</p></div>
+        <ul class="lista plano-lista"><li>Alojamento e cópias de segurança</li><li>Atualizações e apoio</li><li>Os seus dados são sempre seus</li></ul></li>
+    </ol>
+  </div>
+</section>
+
+<hr class="fio">
+
+<section aria-labelledby="t-faq-f">
+  <div class="w duas">
+    <div class="cab rv">
+      <p class="rot">Dúvidas frequentes</p>
+      <h2 id="t-faq-f">Antes de <em>pedir.</em></h2>
+    </div>
+    <div class="faq rv">
+      <details><summary>Preciso de instalar alguma coisa?</summary><p>Não. A ferramenta abre no navegador, no computador ou no telemóvel, com o seu acesso.</p></details>
+      <details><summary>Posso mudar os preços sozinho?</summary><p>Sim. Os preços ficam numa tabela que só você altera. Os orçamentos seguintes saem logo com os valores novos.</p></details>
+      <details><summary>Para que serve a mensalidade?</summary><p>Mantém a ferramenta a funcionar: alojamento, cópias de segurança, atualizações e apoio sempre que precisar.</p></details>
+      <details><summary>Tenho de ser cliente de marketing?</summary><p>Não. As ferramentas podem ser pedidas à parte, com ou sem um plano mensal.</p></details>
+    </div>
+  </div>
+</section>

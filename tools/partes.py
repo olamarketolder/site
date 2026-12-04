@@ -1,5 +1,5 @@
 # Fragmentos partilhados para gerar as páginas
-TABS=[('./','Início','inicio'),('abordagem.html','Abordagem','abordagem'),('servicos.html','Serviços','servicos'),('sobre.html','Sobre','sobre'),('pedido.html','Contacto','contacto')]
+TABS=[('./','Início','inicio'),('abordagem.html','Abordagem','abordagem'),('servicos.html','Serviços','servicos'),('ferramentas.html','Ferramentas','ferramentas'),('sobre.html','Sobre','sobre'),('pedido.html','Contacto','contacto')]
 def separadores(atual):
     lis=[]
     for href,t,k in TABS:
