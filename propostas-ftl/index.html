@@ -1036,17 +1036,17 @@ $('#ed').addEventListener('click',e=>{
  const z=+b.dataset.z,r=+b.dataset.r,v=b.dataset.v;
  const A={
   addZ:()=>{const n=st.zonas.filter(x=>x.nome.startsWith(v)).length;st.zonas.push(zone(v==='Outra'?'Nova divisão':(n?v+' '+(n+1):v)))},
-  delZ:()=>st.zonas.splice(z,1),
-  addL:()=>st.zonas[z].linhas.push(line()),
-  delL:()=>st.zonas[z].linhas.splice(r,1),
-  addM:()=>st.zonas[z].ml.push({id:uid(),d:v,c:'',p:v==='Meia esquadria'?cfg.me:''}),
-  delM:()=>st.zonas[z].ml.splice(r,1),
-  addO:()=>st.obras.push(obraRel('')),
-  delO:()=>st.obras.splice(z,1),
-  addD:()=>st.obras[z].linhas.push(eqLine(v)),
-  delD:()=>st.obras[z].linhas.splice(r,1),
-  addE:()=>st.extras.push({id:uid(),d:v,v:''}),
-  delE:()=>st.extras.splice(r,1),
+  delZ:()=>{st.zonas.splice(z,1)},
+  addL:()=>{st.zonas[z].linhas.push(line())},
+  delL:()=>{st.zonas[z].linhas.splice(r,1)},
+  addM:()=>{st.zonas[z].ml.push({id:uid(),d:v,c:'',p:v==='Meia esquadria'?cfg.me:''})},
+  delM:()=>{st.zonas[z].ml.splice(r,1)},
+  addO:()=>{st.obras.push(obraRel(''))},
+  delO:()=>{st.obras.splice(z,1)},
+  addD:()=>{st.obras[z].linhas.push(eqLine(v))},
+  delD:()=>{st.obras[z].linhas.splice(r,1)},
+  addE:()=>{st.extras.push({id:uid(),d:v,v:''})},
+  delE:()=>{st.extras.splice(r,1)},
   saveEnt:()=>{const f=st.f;if(!(f.trab||'').trim()){toast('Escreva ou dite primeiro os trabalhos realizados');return 1}
    const e={id:f.id||uid(),data:f.data||today(),equipa:(f.equipa||'').trim(),horas:(f.horas||'').trim(),trab:f.trab.trim(),ocor:(f.ocor||'').trim(),mat:(f.mat||'').trim(),prox:(f.prox||'').trim()};
    const i=st.entradas.findIndex(x=>x.id===e.id);if(i>=0)st.entradas[i]=e;else st.entradas.push(e);
