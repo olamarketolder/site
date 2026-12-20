@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /propostas-ftl/
 
 Sitemap: https://marketolder.pt/sitemap.xml
