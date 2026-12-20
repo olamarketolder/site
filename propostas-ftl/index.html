@@ -32,8 +32,16 @@ header img{height:40px}
 .hb:hover{border-color:var(--gold)}
 .hb.gold{background:linear-gradient(180deg,#d8bb85,#b8955c);border-color:transparent;color:#14110b;font-weight:600}
 select.hb{max-width:230px;appearance:none;padding-right:18px}
+.tabs{display:grid;grid-template-columns:1fr 1fr;background:#0b0c0e;border-bottom:1px solid #2b2620;position:sticky;top:0;z-index:6}
+.tabs button{display:flex;align-items:center;justify-content:center;gap:14px;border:0;background:none;padding:16px 12px 14px;min-height:76px;color:var(--mute);border-bottom:3px solid transparent;text-align:left}
+.tabs svg{width:30px;height:30px;flex:none}
+.tabs b{display:block;font:600 24px/1.1 'Cormorant Garamond',serif}
+.tabs small{display:block;font-size:12.5px;margin-top:2px}
+.tabs button[aria-selected=true]{color:var(--ink);border-bottom-color:var(--gold);background:linear-gradient(180deg,#17150f,#0b0c0e)}
+.tabs button[aria-selected=true] svg{color:var(--gold)}
+@media(max-width:600px){.tabs button{flex-direction:column;gap:4px;text-align:center;padding:10px 6px}.tabs b{font-size:18px}.tabs small{display:none}.tabs svg{width:22px;height:22px}}
 main{max-width:1560px;margin:0 auto;padding:24px clamp(12px,3vw,36px) 120px;display:grid;gap:28px;grid-template-columns:minmax(0,1fr)}
-@media(min-width:1150px){main{grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr)}#viewSw,.bar .see{display:none}#prev{position:sticky;top:20px;align-self:start;max-height:calc(100vh - 40px);overflow:auto;border-radius:6px;scrollbar-width:thin}}
+@media(min-width:1150px){main{grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr)}#viewSw,.bar .see{display:none}#prev{position:sticky;top:96px;align-self:start;max-height:calc(100vh - 110px);overflow:auto;border-radius:6px;scrollbar-width:thin}}
 @media(max-width:1149px){body[data-view=edit] #prev{display:none}body[data-view=doc] #ed{display:none}}
 .seg{display:flex;border:1px solid var(--line);border-radius:999px;padding:4px;gap:4px;background:var(--panel)}
 .seg button{flex:1;border:0;background:none;color:var(--mute);border-radius:999px;min-height:42px;font-weight:600}
@@ -186,6 +194,10 @@ details summary{cursor:pointer;font:600 20px 'Cormorant Garamond',serif;min-heig
   <button class="hb gold" id="pdf">Descarregar PDF</button>
  </div>
 </header>
+<nav class="tabs" id="tabs" role="tablist" aria-label="Tipo de obra">
+ <button role="tab" data-m="dia" aria-selected="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="3" y="5" width="18" height="16" rx="1"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><span><b>Obras ao dia</b><small>Equipas × dias de trabalho</small></span></button>
+ <button role="tab" data-m="m2" aria-selected="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="3" y="3" width="18" height="18"/><path d="M3 9h18M3 15h18M9 3v18M15 3v18"/></svg><span><b>Obras ao metro quadrado</b><small>Medições por divisão</small></span></button>
+</nav>
 <main>
  <div class="seg" id="viewSw" role="group" aria-label="Vista"><button data-view="edit" aria-pressed="true">Preparar</button><button data-view="doc" aria-pressed="false">Ver proposta</button></div>
  <section id="ed"></section>
@@ -666,9 +678,9 @@ if(!cfg.intro)cfg.intro=CFG0.intro;
 
 const line = (d='') => ({id:uid(),d,l:'',a:'',q:'1',p:cfg.m2});
 const zone = nome => ({id:uid(),nome,linhas:[line(nome.startsWith('Cozinha')?'Bancada':nome.startsWith('Escada')?'Degraus':'Paredes'),line('Pavimento')],ml:[]});
-function fresh(){
+function fresh(modo='m2'){
  return {id:uid(),num:'FTL-'+new Date().getFullYear()+'-'+String(cfg.seq).padStart(3,'0'),data:today(),validade:cfg.validade,cliente:'',contacto:'',obra:'',
-  modo:'m2',zonas:[zone('Casa de banho principal')],dias:[{id:uid(),d:'Equipa de aplicação',n:'1',dias:'5',p:cfg.dia}],
+  modo,zonas:[zone('Casa de banho principal')],dias:[{id:uid(),d:'Equipa de aplicação',n:'1',dias:'5',p:cfg.dia}],
   extras:[],desc:'',iva:cfg.iva,ivaModo:'acresce',intro:cfg.intro,notas:cfg.notas};
 }
 function sample(){
@@ -681,7 +693,9 @@ function sample(){
  s.extras=[{id:uid(),d:'Deslocação',v:'60'}];
  return s;
 }
-let st = ls.get('ftl.draft',null) || sample();
+const D={m2:ls.get('ftl.draft.m2',null),dia:ls.get('ftl.draft.dia',null)};
+{const old=ls.get('ftl.draft',null);if(old&&!D[old.modo])D[old.modo]=old}
+let st = D[ls.get('ftl.modo','m2')] || (ls.get('ftl.modo','m2')==='dia'?fresh('dia'):sample());
 if(st.intro===undefined)st.intro=cfg.intro;
 let saved = ls.get('ftl.orcs',[]);
 const STORE_OK=(()=>{try{localStorage.setItem('ftl.t','1');localStorage.removeItem('ftl.t');return true}catch(e){return false}})();
@@ -708,9 +722,7 @@ const IC={m2:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-
 
 function edHTML(){
  const m2 = st.modo==='m2';
- let h = `<div class="sec"><h2>Tipo de trabalho</h2><p class="lead">Escolha como esta obra vai ser cobrada.</p><div class="modes">
-  <button class="mc" data-act="modo" data-v="m2" aria-pressed="${m2}">${IC.m2}<b>Ao metro quadrado</b><span>Medições por divisão, com meia esquadria e outros extras ao metro.</span></button>
-  <button class="mc" data-act="modo" data-v="dia" aria-pressed="${!m2}">${IC.dia}<b>Ao dia</b><span>Equipas e dias de trabalho, a um valor diário.</span></button></div></div>`;
+ let h = '';
  h += `<div class="sec"><h2>Cliente e obra</h2><p class="lead">Aparece no topo da proposta.</p><div class="grid">
   ${inp('cliente',st.cliente,'Cliente','','Nome do cliente')}
   ${inp('obra',st.obra,'Obra','','Ex.: Moradia particular · Cascais')}
@@ -840,10 +852,21 @@ function refresh(){
  } else {c.d.forEach((r,ri)=>set('o-d'+ri,`<b>${eur(r.tot)}</b>`));$('#barMeta').textContent=nf(c.ndias,c.ndias%1?1:0)+' dias de trabalho'}
  $('#barTot').textContent=eur(c.total);
  clearTimeout(pt);pt=setTimeout(()=>drawDoc(calc()),150);
- ls.set('ftl.draft',st);
+ ls.set('ftl.draft.'+st.modo,st);ls.set('ftl.modo',st.modo);
 }
 function render(){$('#ed').innerHTML=edHTML();refresh();fillSaved()}
-function fillSaved(){$('#abrir').innerHTML='<option value="">Guardadas ('+saved.length+')</option>'+saved.map((s,i)=>`<option value="${i}">${esc(s.num)} · ${esc(s.cliente||'sem nome')}</option>`).join('')}
+function fillSaved(){
+ const L=saved.map((s,i)=>[s,i]).filter(([s])=>(s.modo||'m2')===st.modo);
+ $('#abrir').innerHTML='<option value="">Guardadas ('+L.length+')</option>'+L.map(([s,i])=>`<option value="${i}">${esc(s.num)} · ${esc(s.cliente||'sem nome')}</option>`).join('');
+ document.querySelectorAll('#tabs button').forEach(b=>b.setAttribute('aria-selected',b.dataset.m===st.modo));
+}
+$('#tabs').addEventListener('click',e=>{
+ const b=e.target.closest('button');if(!b||b.dataset.m===st.modo)return;
+ ls.set('ftl.draft.'+st.modo,st);D[st.modo]=st;
+ st=D[b.dataset.m]||ls.get('ftl.draft.'+b.dataset.m,null)||fresh(b.dataset.m);
+ if(st.intro===undefined)st.intro=cfg.intro;
+ render();scrollTo(0,0);
+});
 let tt;function toast(t){const e=$('#toast');e.textContent=t;e.classList.add('on');clearTimeout(tt);tt=setTimeout(()=>e.classList.remove('on'),2600)}
 
 $('#ed').addEventListener('input',e=>{
@@ -857,7 +880,6 @@ $('#ed').addEventListener('click',e=>{
  const b=e.target.closest('[data-act]');if(!b)return;
  const z=+b.dataset.z,r=+b.dataset.r,v=b.dataset.v;
  const A={
-  modo:()=>st.modo=v,
   addZ:()=>{const n=st.zonas.filter(x=>x.nome.startsWith(v)).length;st.zonas.push(zone(v==='Outra'?'Nova divisão':(n?v+' '+(n+1):v)))},
   delZ:()=>st.zonas.splice(z,1),
   addL:()=>st.zonas[z].linhas.push(line()),
@@ -876,7 +898,7 @@ $('#ed').addEventListener('click',e=>{
 function view(v){document.body.dataset.view=v;requestAnimationFrame(fit);document.querySelectorAll('#viewSw button').forEach(x=>x.setAttribute('aria-pressed',x.dataset.view===v));$('#see').textContent=v==='doc'?'Voltar a preparar':'Ver proposta';scrollTo(0,0)}
 $('#viewSw').addEventListener('click',e=>{const b=e.target.closest('button');if(b)view(b.dataset.view)});
 $('#see').addEventListener('click',()=>view(document.body.dataset.view==='doc'?'edit':'doc'));
-$('#novo').addEventListener('click',()=>{st=fresh();render();view('edit');toast('Nova proposta '+st.num)});
+$('#novo').addEventListener('click',()=>{st=fresh(st.modo);render();view('edit');toast('Nova proposta '+st.num)});
 $('#guardar').addEventListener('click',()=>{
  const i=saved.findIndex(s=>s.id===st.id),cp=JSON.parse(JSON.stringify(st));
  if(i>=0)saved[i]=cp;else{saved.unshift(cp);cfg.seq++;ls.set('ftl.cfg',cfg)}
