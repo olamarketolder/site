@@ -17,7 +17,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&display=swap">
 <style>
-:root{color-scheme:light;--bg:#e4d6be;--panel:rgba(251,247,239,.3);--panel2:#f6efe2;--ink:#1b1915;--mute:#6c6355;--line:rgba(70,52,28,.16);--gold:#9a7536;--gold2:#7d5b26;--ivory:#fbf9f5}
+:root{color-scheme:light;--bg:#e4d6be;--panel:rgba(251,247,239,.48);--panel2:#f6efe2;--ink:#120f0b;--mute:#40382d;--line:rgba(70,52,28,.16);--gold:#80602a;--gold2:#6a4b1c;--ivory:#fbf9f5}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Archivo,system-ui,sans-serif;overflow-x:clip}
 body{background:var(--bg) var(--trav) top center/100% auto repeat-y}
@@ -62,9 +62,9 @@ label{display:block;font-size:12.5px;color:var(--mute);margin-bottom:2px;letter-
 input,select,textarea{font:inherit;font-size:16px;color:var(--ink);background:transparent;border:0;border-bottom:1px solid rgba(70,52,28,.3);border-radius:0;padding:8px 2px;width:100%;min-height:44px}
 select{background:transparent}
 select option{background:#fbf7ef;color:#1b1915}
-input::placeholder,textarea::placeholder{color:#a39884}
+input::placeholder,textarea::placeholder{color:#857a66}
 input:focus,select:focus,textarea:focus{border-color:var(--gold);outline:none}
-textarea{background:rgba(255,252,246,.28);border:1px solid rgba(70,52,28,.24);border-radius:10px;padding:12px;min-height:110px;resize:vertical;line-height:1.5}
+textarea{background:rgba(255,252,246,.5);border:1px solid rgba(70,52,28,.24);border-radius:10px;padding:12px;min-height:110px;resize:vertical;line-height:1.5}
 .num{text-align:right;font-variant-numeric:tabular-nums}
 .zone{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:18px 18px 14px;margin-bottom:14px}
 .zh{display:flex;align-items:center;gap:10px;margin-bottom:6px}
@@ -179,8 +179,8 @@ details summary{cursor:pointer;font:600 20px 'Cormorant Garamond',serif;min-heig
 .pg .dl i{font-style:normal;font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:#9b7c48;padding-top:2px}
 .pg .dl p{margin:0;font-size:12.5px;line-height:1.55;color:#2b2925}
 /* letras gravadas no travertino */
-body{color:#231e17;text-shadow:0 1px 0 rgba(255,251,242,.55)}
-h2,.tabs b,.brand b,.mc b,.ent b,.zh input,details summary,.sheet h3,#lock b{color:#2b241a;text-shadow:0 1px 0 rgba(255,251,242,.85),0 -1px 0 rgba(70,50,25,.35),0 0 1px rgba(70,50,25,.25)}
+body{color:#120f0b;text-shadow:0 1px 0 rgba(255,251,242,.6),0 0 6px rgba(246,239,226,.9)}
+h2,.tabs b,.brand b,.mc b,.ent b,.zh input,details summary,.sheet h3,#lock b{color:#1a140c;text-shadow:0 1px 0 rgba(255,251,242,.9),0 -1px 0 rgba(70,50,25,.35),0 0 8px rgba(246,239,226,.9)}
 h2{font-size:34px;letter-spacing:.01em}
 .zsum,.bar .t b{text-shadow:0 1px 0 rgba(255,251,242,.8),0 -1px 0 rgba(70,50,25,.3)}
 .hb.gold,.seg button[aria-pressed=true],.toast,#pages,#pages *{text-shadow:none}
@@ -691,7 +691,7 @@ function travertino(w,h,seed){
  const g=x.createLinearGradient(0,0,0,H);g.addColorStop(0,'#e9ddc8');g.addColorStop(.45,'#e1d1b6');g.addColorStop(1,'#e7dac4');x.fillStyle=g;x.fillRect(0,0,W,H);
  for(let i=0;i<110;i++){
   const y0=r()*H,th=1.5+r()*(i<16?50:14),dark=r()<.58,A=.5+r()*3,B=r()*1.5,f1=r()*T,f2=r()*T,k=1+(r()*2|0);
-  x.fillStyle=dark?`rgba(${145+r()*35|0},${112+r()*28|0},${72+r()*22|0},${.05+r()*.12})`:`rgba(250,244,232,${.08+r()*.22})`;
+  x.fillStyle=dark?`rgba(${145+r()*35|0},${112+r()*28|0},${72+r()*22|0},${.04+r()*.08})`:`rgba(250,244,232,${.08+r()*.22})`;
   x.filter=r()<.55?`blur(${1+r()*4}px)`:'none';
   const yy=(px,o)=>y0+o+A*Math.sin(T*k*px/W+f1)+B*Math.sin(T*2*k*px/W+f2);
   x.beginPath();x.moveTo(-10,yy(-10,0));for(let px=0;px<=W+10;px+=10)x.lineTo(px,yy(px,0));
