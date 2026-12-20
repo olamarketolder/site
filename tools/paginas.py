@@ -4,7 +4,7 @@ Atenção: reescreve essas quatro páginas por inteiro (alterações feitas à m
 import sys,re
 sys.path.insert(0,__import__('os').path.dirname(__file__))
 from partes import *
-idx=open('index.html',encoding='utf-8').read()
+idx=open(__import__('os').path.join(__import__('os').path.dirname(__file__),'base-inicio.html'),encoding='utf-8').read()
 def corta(ini,fim,incl_fim=True):
     a=idx.index(ini); b=idx.index(fim,a)+(len(fim) if incl_fim else 0); return idx[a:b]
 
@@ -47,7 +47,7 @@ servicos=f'''<section aria-labelledby="t-planos">
 
     <div class="extras-t rv"><h3>Ferramentas para o seu negócio</h3><p>Feitas à medida, com uma pequena mensalidade.</p></div>
     <ul class="carta rv">
-      <li><a href="ferramentas.html#orcamentos"><span>Software de orçamentos</span><b>desde 150 € + 25 €/mês</b></a></li>
+      <li><a href="ferramentas.html#orcamentos"><span>Software de orçamentos</span><b>desde 250 € + mensalidade desde 25 €</b></a></li>
       <li><a href="pedido.html#agendamento"><span>Agendamento online</span><b>50 € + 20 €/mês</b></a></li>
     </ul>
     <p class="mais rv"><a href="ferramentas.html#demo">Experimentar a demonstração de orçamentos <span aria-hidden="true">→</span></a></p>
@@ -205,7 +205,7 @@ sobre=f'''<section aria-labelledby="t-quem">
 </section>
 '''
 pagina('sobre.html','Sobre · Marketolder',
-  'Marketing para pequenos negócios em Braga, feito por quem o estudou a sério: licenciatura em Marketing, prémios de mérito como melhor aluno e mais de 200 horas de formação em marketing digital.',
+  'Feito à medida para pequenos negócios em Braga, por por quem o estudou a sério: licenciatura em Marketing, prémios de mérito como melhor aluno e mais de 200 horas de formação em marketing digital.',
   'sobre.html','sobre','Sobre','Marketing feito por quem <em>o estudou a sério.</em>',
   'Sobriedade, método e proximidade, ao serviço de negócios que querem ser bem tratados.',sobre)
 # ---------- FERRAMENTAS ----------

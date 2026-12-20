@@ -11,8 +11,9 @@ Este repositório é o site da **Marketolder**, uma marca de serviços de market
 
 ## Marca
 - **Nome:** Marketolder (escreve-se assim, sem H). No logótipo, em maiúsculas espaçadas: MARKETOLDER.
-- **Assinatura:** "Marketing para pequenos negócios"
-- **Promessa:** "Pomos o seu negócio onde os clientes o procuram."
+- **Assinatura (desde 20 dez 2026):** "Feito à medida para pequenos negócios" (substitui "Marketing para pequenos negócios").
+- **Proposta de valor:** "Feito à medida do seu negócio." Antes de propor seja o que for, ver como o negócio trabalha; depois fazer o que falta (presença online, imagem ou uma ferramenta à medida). Na página inicial fala o Luís, na 1.ª pessoa.
+- Não mostrar no site o caso da ferramenta feita para um cliente (nem anonimizado) até o dono decidir.
 - **Posicionamento (indicação do dono):** **autenticidade**. Não somos "virais" nem caçadores de tendências: cada marca é única, tem o seu ADN, e o nosso trabalho é trabalhar a sua identidade e promover a sua autenticidade, porque é isso que liga as pessoas às marcas.
 - **Personalidade:** sóbria, competente, próxima, sólida. Estilo **Old Money**: elegância discreta, nada de espalhafato, nada de "growth hacking", nada de emojis.
 
@@ -21,22 +22,22 @@ Cinco feixes de pontas redondas que nascem de um ponto, abertos em leque para ci
 
 Geometria (viewBox `-170 -100 340 190`): para cada ângulo em [-64, -32, 0, 32, 64] graus, uma linha de raio 50 a raio 150 a partir do ponto (0, 70), `stroke-width 26`, `stroke-linecap round`. Ficheiros prontos em `assets/` (SVG e PNG transparentes, versões verde e marfim, vertical, horizontal e símbolo).
 
-### Cores
+### Linha visual "Papel de carta" (escolhida pelo dono a 20 dez 2026; substitui a anterior)
+O dono achava que o site "parecia feito por IA". Evitar: fundo marfim + serifa de destaque + camel; títulos com a 2.ª metade em itálico ou noutra cor; rótulos pequenos em maiúsculas espaçadas; numeração decorativa (I, II, 01); três cartões iguais; brilho atrás do topo; animação a subir em cada secção; travessões; botões genéricos como "Marcar uma conversa".
+
 | Nome | HEX | Uso |
 |---|---|---|
-| Verde Inglês | `#1E3A2F` | principal |
-| Marfim | `#F3EEE2` | fundos |
-| Camel | `#B08D57` | destaque, feixe central (usar com parcimónia) |
+| Verde Inglês | `#1E3A2F` | principal: cabeçalho, menu, topo das páginas, blocos |
+| Papel | `#F7F5F0` | fundos claros |
+| Amarelo da seta | `#E3B21B` | acento: "à medida" no título, sublinhados das ligações, botão do plano destacado. Só sobre verde ou como sublinhado |
+| Granito | `#E9E7E2` | fundo de secção pontual |
 | Tinta | `#1B1B18` | texto |
-| Marinho | `#1D2A38` | secundária, pontual |
-| Bordéus | `#5A2330` | uso raro |
-| Pedra | `#8C877B` | neutra, texto secundário |
+| Camel | `#B08D57` | só no feixe central do símbolo |
 
-Proporção: marfim e verde fazem ~80% de tudo; o camel é o pormenor de requinte.
-
-### Tipografia (Google Fonts)
-- **Cormorant Garamond** (500/600/700 e itálico 500): títulos, frases de destaque, nome da marca (maiúsculas, `letter-spacing` ~0.2em).
-- **Inter** (400/500/600): texto, preços, botões. Pequenos rótulos de secção em maiúsculas espaçadas, a camel.
+- **Títulos:** Young Serif (400, direita, nunca itálico). **Texto:** Libre Franklin (300 a 700). **Nome no logótipo e legendas:** Libre Caslon Text, maiúsculas espaçadas só no logótipo. Fontes em `assets/fonts`.
+- **Imagem:** a fotografia real do marco do Caminho de Santiago (granito, vieira em azulejo, seta amarela), de banco de imagens com licença, sem crédito (decisão do dono). No topo aparece como uma prova impressa, ligeiramente inclinada, com a legenda "Caminho de Santiago. Daqui nasceu o símbolo."
+- **Chamada à ação:** sem botão no topo; uma linha sublinhada a amarelo, "Mande-me uma mensagem pelo WhatsApp.", com "Quem responde sou eu, o Luís." por baixo.
+- Sem animações de entrada. Os estilos da linha nova estão no fim de `assets/estilo.css`.
 
 ### Tom de voz
 Fala como um bom alfaiate: sabe muito, explica pouco e com precisão. Diretos, calmos, concretos, educados, confiantes sem arrogância. Exemplo bom: "Em quatro semanas, o seu restaurante passa a aparecer no Google com fotos, horário e avaliações." Exemplo a evitar: "BOMBA!! Vamos levar o teu negócio para o próximo nível!!!"
@@ -66,7 +67,7 @@ O fundador é licenciado em Marketing, recebeu **prémios de mérito como melhor
 - Newsletter mensal: 20 €/mês
 
 **Ferramentas para o seu negócio (página `ferramentas.html`, desde 4 dez 2026)**
-- Software de orçamentos: desde 150 € + 25 €/mês (decisão do dono, 4 dez 2026; pode subir se tiver procura)
+- Software de orçamentos / ferramenta à medida: desde 250 € + mensalidade desde 25 € (decisão do dono, 20 dez 2026; substitui "desde 150 € + 25 €/mês")
 - Agendamento online: 50 € (configuração) + 20 €/mês; incluído no Crescimento (decisão do dono, 13 nov 2026; ferramenta própria a construir quando houver o primeiro pedido)
 - Outra ferramenta à medida: proposta sem compromisso
 - A página tem uma demonstração a funcionar (`assets/orcamento.js`) com a **Três Anéis**, carpintaria fictícia do Reel do logótipo: manter sempre "Exemplo ilustrativo" e a nota de empresa e preços fictícios.
@@ -76,7 +77,7 @@ O fundador é licenciado em Marketing, recebeu **prémios de mérito como melhor
 Domínio e alojamento, quando necessários, ficam em nome e a cargo do cliente; o registo do domínio é feito por nós no Arranque (decisão do dono, 14 nov 2026). **IVA:** decisão do dono (7 nov 2026): manter os preços como estão, sem referência ao IVA.
 
 ## Estrutura
-O site tem várias páginas (decisão do dono): `index.html` (página inicial, com todas as secções abaixo em versão resumida e ligações "Saber mais"), `abordagem.html`, `servicos.html`, `ferramentas.html`, `sobre.html` e `pedido.html` (contacto: formulário). Os separadores por baixo do topo são o menu do site, iguais em todas as páginas. Estilos e código partilhados em `assets/estilo.css` e `assets/site.js`; `tools/paginas.py` gera as páginas interiores.
+O site tem várias páginas (decisão do dono): `index.html` (página inicial, com todas as secções abaixo em versão resumida e ligações "Saber mais"), `abordagem.html`, `servicos.html`, `ferramentas.html`, `sobre.html` e `pedido.html` (contacto: formulário). Os separadores por baixo do topo são o menu do site, iguais em todas as páginas. Estilos e código partilhados em `assets/estilo.css` e `assets/site.js`; `tools/paginas.py` gera as páginas interiores a partir de `tools/base-inicio.html` (a página inicial antiga, que guarda os blocos de serviços, ADN e selos) e de `tools/partes.py`. A página inicial (`index.html`) é escrita à mão.
 
 ### Secções da página inicial
 1. **Topo:** símbolo animado + "O seu negócio, encontrado." + subtítulo + botões "Começar por 150 €" e "Ver serviços".

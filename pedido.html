@@ -6,7 +6,7 @@
 <title>Pedir proposta · Marketolder</title>
 <meta name="description" content="Diga-nos o que procura e o nome do seu negócio. Respondemos em 24 horas, sem compromisso.">
 <link rel="canonical" href="https://marketolder.pt/pedido.html">
-<meta name="theme-color" content="#F3EEE2">
+<meta name="theme-color" content="#1E3A2F">
 <meta name="format-detection" content="telephone=no">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_PT">
@@ -16,8 +16,8 @@
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
-<link rel="preload" href="assets/fonts/cormorant-garamond.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/young-serif.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/libre-franklin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/estilo.css">
 <style>
 /* Página do pedido: só o que é próprio do formulário (o resto vem de assets/estilo.css) */
@@ -31,16 +31,16 @@
 /* Resumo do produto escolhido */
 .resumo{margin-top:40px;background:var(--verde);color:var(--marfim);padding:30px 30px 26px;position:relative}
 .resumo::after{content:"";position:absolute;inset:8px;border:1px solid rgba(176,141,87,.5);pointer-events:none}
-.resumo .tag{font-size:12px;letter-spacing:.2em;text-transform:uppercase;font-weight:600;color:var(--camel-claro)}
+.resumo .tag{font-size:14px;font-weight:600;color:var(--camel-claro)}
 .resumo h2{color:var(--marfim);font-size:34px;margin:10px 0 6px}
 .resumo .preco{font-family:var(--serif);font-size:24px;color:var(--marfim);font-variant-numeric:lining-nums}
 .resumo ul{list-style:none;margin-top:18px;font-size:15px;color:rgba(243,238,226,.85)}
 .resumo li{display:flex;align-items:baseline;padding:8px 0;border-top:1px solid var(--linha-v)}
-.resumo li::before{content:"";flex:none;width:10px;height:1px;background:var(--camel);margin-right:12px;transform:translateY(-4px)}
+.resumo li::before{content:"";flex:none;width:10px;height:1px;background:var(--amarelo);margin-right:12px;transform:translateY(-4px)}
 .resumo .ajuda{font-size:15px;color:rgba(243,238,226,.85);margin-top:12px;max-width:30em}
 .pg-pedido .garantias{list-style:none;display:flex;justify-content:flex-start;flex-wrap:wrap;gap:8px 26px;margin-top:26px;font-size:14px;color:var(--pedra-txt)}
 .pg-pedido .garantias li{display:flex;align-items:center;gap:10px}
-.pg-pedido .garantias li::before{content:"";width:5px;height:5px;border-radius:50%;background:var(--camel)}
+.pg-pedido .garantias li::before{content:"";width:5px;height:5px;border-radius:50%;background:var(--amarelo)}
 
 /* Formulário */
 form{display:grid;grid-template-columns:1fr 1fr;gap:22px 20px}
@@ -182,7 +182,7 @@ input:focus,select:focus,textarea:focus{outline:none;border-color:var(--verde);b
               <option value="newsletter">Newsletter mensal · 20 €/mês</option>
             </optgroup>
             <optgroup label="Ferramentas para o seu negócio">
-              <option value="orcamentos">Software de orçamentos · desde 150 € + 25 €/mês</option>
+              <option value="orcamentos">Software de orçamentos · desde 250 € + mensalidade desde 25 €</option>
               <option value="agendamento">Agendamento online · 50 € + 20 €/mês</option>
               <option value="ferramenta">Outra ferramenta à medida</option>
             </optgroup>
@@ -245,6 +245,7 @@ input:focus,select:focus,textarea:focus{outline:none;border-color:var(--verde);b
       <span class="marca">Marketolder</span>
     </a>
     <div class="dados">
+      <span>Feito à medida para pequenos negócios</span>
       <span>Braga · Portugal</span>
       <a href="mailto:ola@marketolder.pt">ola@marketolder.pt</a>
       <a href="tel:+351913499910">+351 913 499 910</a>
@@ -272,7 +273,7 @@ input:focus,select:focus,textarea:focus{outline:none;border-color:var(--verde);b
     'menu-qr':{tag:'Extra',nome:'Menu digital com QR',preco:'25 €'},
     'whatsapp':{tag:'Extra',nome:'WhatsApp Business configurado',preco:'30 €'},
     'newsletter':{tag:'Extra',nome:'Newsletter mensal',preco:'20 €/mês'},
-    'orcamentos':{tag:'Ferramenta',nome:'Software de orçamentos',preco:'desde 150 € + 25 €/mês',itens:['Feito com os seus produtos e preços','Propostas com a sua imagem, em PDF','No computador ou no telemóvel','Alojamento, atualizações e apoio na mensalidade']},
+    'orcamentos':{tag:'Ferramenta',nome:'Software de orçamentos',preco:'desde 250 € + mensalidade desde 25 €',itens:['Feito com os seus produtos e preços','Propostas com a sua imagem, em PDF','No computador ou no telemóvel','Alojamento, atualizações e apoio na mensalidade']},
     'agendamento':{tag:'Ferramenta',nome:'Agendamento online',preco:'50 € + 20 €/mês'},
     'ferramenta':{tag:'Ferramenta',nome:'Ferramenta à medida',preco:'',ajuda:'Conte-nos que tarefa lhe rouba tempo e como a faz hoje. Respondemos com uma proposta, sem compromisso.'},
     'duvida':{tag:'A sua escolha',nome:'Ainda não sei',preco:'',ajuda:'Sem problema. Conte-nos um pouco sobre o seu negócio e sugerimos o que faz sentido.'}
