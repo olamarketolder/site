@@ -85,57 +85,6 @@ pagina('servicos.html','Marketing para pequenos negócios · Marketolder',
   'servicos.html','servicos','Marketing','Quando o que falta são clientes.',
   'O marketing é um dos serviços que faço. Um arranque para pôr tudo de pé e, se quiser, um acompanhamento todos os meses, ao ritmo do seu negócio.',servicos)
 
-# ---------- ABORDAGEM ----------
-adn=corta('<figure class="adn rv">','</figure>')
-princ=corta('<ul class="principios">','</ul>')
-abordagem=f'''<section id="como" aria-labelledby="t-como">
-  <div class="w">
-    <div class="cab"><h2 id="t-como">Primeiro ver, depois fazer</h2></div>
-    <ol class="passos-d">
-      <li><div><h3>Ver como trabalha</h3><p>Conta-me o seu dia. Se fizer sentido, vou ao negócio ver como se faz um orçamento, como entra uma encomenda, onde é que se perde tempo.</p></div>
-        <ul class="lista plano-lista"><li>Por mensagem, ao telefone ou ao vivo</li><li>Resposta em 24 horas</li><li>Sem compromisso</li></ul></li>
-      <li><div><h3>Dizer o que resolvia</h3><p>Pode ser uma ferramenta, pode ser marketing, podem ser as duas coisas. Se não fizer falta nada, também lho digo.</p></div>
-        <ul class="lista plano-lista"><li>Em português claro</li><li>Preço fechado antes de começar</li></ul></li>
-      <li><div><h3>Fazer e afinar consigo</h3><p>Experimenta no dia a dia e diz-me o que não está bem. É aí que uma coisa feita à medida se distingue de uma comprada pronta.</p></div>
-        <ul class="lista plano-lista"><li>Com a sua marca e os seus nomes</li><li>Aprova tudo antes de sair</li></ul></li>
-      <li><div><h3>Ficar por perto</h3><p>O negócio muda e o que fiz muda com ele. A mensalidade serve para isso.</p></div>
-        <ul class="lista plano-lista"><li>Manutenção, atualizações e apoio nas ferramentas</li><li>Trabalho todos os meses no marketing</li></ul></li>
-    </ol>
-    <p class="mais"><a href="./#exemplos">Ver quatro exemplos</a></p>
-  </div>
-</section>
-
-<section class="verde" aria-labelledby="t-adn">
-  <div class="w duas">
-    <div class="cab">
-      <h2 id="t-adn">E quando é marketing, começa-se pela pessoa</h2>
-      <p class="lead">Um café não é igual a outro café. Antes de publicar seja o que for, procuro o que torna o seu negócio diferente, e isso fica escrito num guia de identidade.</p>
-    </div>
-    <ul class="pontos-l">
-      <li><h3>A história</h3><p>Como começou e porquê. É muitas vezes o que mais aproxima as pessoas.</p></li>
-      <li><h3>As pessoas</h3><p>Quem atende, quem faz, quem está por trás do balcão.</p></li>
-      <li><h3>A maneira de fazer</h3><p>Aquilo que faz melhor do que ninguém na sua rua.</p></li>
-      <li><h3>A forma de falar</h3><p>O tom com que trata os clientes, ao vivo e online.</p></li>
-    </ul>
-  </div>
-</section>
-
-<section aria-labelledby="t-manif">
-  <div class="w">
-    <div class="aut-topo">
-      <div class="cab"><h2 id="t-manif">Não há duas marcas iguais</h2></div>
-      <div class="texto"><p>Sigo as tendências com atenção, mas só as uso quando servem a sua marca. O objetivo não é um momento viral: é que as pessoas o reconheçam, confiem em si e voltem.</p></div>
-    </div>
-    {adn}
-    <p class="mais"><a href="servicos.html">Ver os serviços de marketing</a></p>
-  </div>
-</section>
-'''
-pagina('abordagem.html','Abordagem · Marketolder',
-  'Primeiro vejo como o negócio trabalha, depois faço o que falta: uma ferramenta à medida, marketing, ou as duas coisas. Pequenos negócios em Braga.',
-  'abordagem.html','abordagem','Abordagem','Antes de fazer, vou ver.',
-  'Um bom alfaiate não começa pelo tecido, começa pela fita métrica. Aqui é igual: só depois de perceber como trabalha é que lhe digo o que faz falta.',abordagem)
-
 # ---------- SOBRE ----------
 selos=corta('<ul class="selos rv">','</ul>')
 sobre=f'''<section aria-labelledby="t-quem">
@@ -183,18 +132,14 @@ sobre=f'''<section aria-labelledby="t-quem">
   </div>
 </section>
 
-<section aria-labelledby="t-valores">
-  <div class="w duas">
-    <div class="cab rv">
-      <p class="rot">Como trabalhamos</p>
-      <h2 id="t-valores">O que pode esperar</h2>
+<section class="h-sec granito" aria-labelledby="t-simbolo">
+  <div class="w simb-g">
+    <figure class="prova"><img src="assets/marco-prova.jpg" width="665" height="900" loading="lazy" alt="Marco de granito do Caminho de Santiago, com a vieira em azulejo azul e amarelo e uma seta amarela pintada"><figcaption>Caminho de Santiago. Daqui nasceu o símbolo.</figcaption></figure>
+    <div>
+      <h2 id="t-simbolo">Um símbolo que vem do Caminho</h2>
+      <p>Em Braga, quem faz o Caminho de Santiago segue setas amarelas pintadas nos muros e nos marcos de granito. Ninguém se perde.</p>
+      <p>O símbolo da Marketolder nasceu dessa seta. Os raios saem todos do mesmo ponto, como na vieira, e o do meio é diferente: é o cliente, sempre ao centro.</p>
     </div>
-    <ul class="pontos-l rv">
-      <li><h3>Clareza</h3><p>Sem palavras difíceis. Percebe o que está a pagar e para que serve.</p></li>
-      <li><h3>Proximidade</h3><p>A Marketolder está em Braga e a resposta chega em 24 horas.</p></li>
-      <li><h3>Rigor</h3><p>Método, não improviso. Cada passo tem uma razão de ser.</p></li>
-      <li><h3>Liberdade</h3><p>O marketing não tem contrato de permanência: pode parar quando quiser.</p></li>
-    </ul>
   </div>
 </section>
 '''

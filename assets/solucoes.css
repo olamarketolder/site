@@ -185,3 +185,16 @@
 /* Marketing: os planos leem-se do mais simples para o mais completo, também no telemóvel */
 .planos .plano{order:0}
 .plano .para{min-height:3.3em;margin-bottom:14px}
+
+/* Cada serviço com o seu preço ao lado */
+.ex h3{font-size:clamp(30px,3.2vw,44px)}
+.diz{margin-top:14px;font-size:clamp(18px,1.5vw,20px);line-height:1.45;color:var(--verde);font-weight:500;text-wrap:balance}
+.ex .oque{margin-top:12px}
+.preco-s{margin-top:24px;padding-top:18px;border-top:1px solid var(--verde);font-size:17px;line-height:1.5;color:var(--tinta)}
+.preco-s b{font-family:var(--serif);font-weight:400;font-size:27px;color:var(--verde);white-space:nowrap}
+.verde .preco-s{border-color:rgba(247,245,240,.3);color:rgba(247,245,240,.82);max-width:32em}
+.verde .preco-s b{color:var(--papel)}
+.duas .preco-s,.h-sec > .w > .preco-s{max-width:32em}
+.so-lista{margin-top:0;border-top:0}.so-lista li:last-child{border-bottom:0}
+.preco-s b{font-variant-numeric:lining-nums}.preco-s span{white-space:nowrap}
+.app-verde{--c:#1E3A2F;--cl:#E8EDE9}

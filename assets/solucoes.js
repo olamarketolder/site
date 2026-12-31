@@ -53,23 +53,15 @@
 
   /* 3. Marcações: horas de 30 em 30 minutos, das 14h00 às 17h30 */
   if($('m-horas')){
-    var ocup={0:['Teresa','Corte'],4:['Inês','Cor'],5:0,6:0}, dur={Corte:1,Cor:3}, serv='Corte', minha=null;
+    var ocup=[0,4,5,6], minha=null;
     var hora=function(s){return (14+Math.floor(s/2))+'h'+(s%2?'30':'00')};
-    var livre=function(s){for(var i=0;i<dur[serv];i++)if((s+i) in ocup||s+i>7)return false;return true};
     var marc=function(){
-      var h=''; for(var s=0;s<8;s++)h+='<button type="button" data-s="'+s+'" aria-pressed="'+(minha===s)+'"'+(livre(s)?'':' disabled')+'>'+hora(s)+'</button>';
+      var h=''; for(var s=0;s<8;s++)h+='<button type="button" data-s="'+s+'" aria-pressed="'+(minha===s)+'"'+(ocup.indexOf(s)<0?'':' disabled')+'>'+hora(s)+'</button>';
       $('m-horas').innerHTML=h;
-      var ag=[[0,'Teresa','Corte'],[4,'Inês','Cor']]; if(minha!==null)ag.push([minha,'Marta',serv]);
-      ag.sort(function(a,b){return a[0]-b[0]});
-      $('m-dia').innerHTML=ag.map(function(x){return li('<span>'+hora(x[0])+' às '+hora(x[0]+dur[x[2]])+'</span><span>'+x[1]+', '+x[2].toLowerCase()+'</span>',x[1]==='Marta'?'nova':'')}).join('');
-      $('m-est').textContent=minha===null?'Escolha uma hora livre, como se fosse a Marta.':'Marcado para terça, às '+hora(minha)+'. A Marta recebe a confirmação e você não atendeu o telefone.';
+      $('m-est').textContent=minha===null?'Escolha uma hora livre, como se fosse a Marta.':'Marcado: Marta, terça às '+hora(minha)+'. E você não atendeu o telefone.';
     };
     $('m-horas').addEventListener('click',function(e){
       var b=e.target.closest('button'); if(!b||b.disabled)return; var s=+b.dataset.s; minha=s; marc(); $('m-horas').children[s].focus();
-    });
-    $('m-serv').addEventListener('click',function(e){
-      var b=e.target.closest('button'); if(!b)return; serv=b.dataset.k; minha=null;
-      [].forEach.call(this.children,function(x){x.setAttribute('aria-pressed',x===b)}); marc();
     });
     marc();
   }

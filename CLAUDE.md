@@ -81,17 +81,17 @@ No esboço (31 dez 2026, proposta por confirmar pelo dono): no Crescimento, uma 
 Domínio e alojamento, quando necessários, ficam em nome e a cargo do cliente; o registo do domínio é feito por nós no Arranque (decisão do dono, 14 nov 2026). **IVA:** decisão do dono (7 nov 2026): manter os preços como estão, sem referência ao IVA.
 
 ## Estrutura
-O site tem várias páginas (decisão do dono): `index.html` (página inicial, com todas as secções abaixo em versão resumida e ligações "Saber mais"), `abordagem.html`, `servicos.html`, `ferramentas.html`, `sobre.html` e `pedido.html` (contacto: formulário). Os separadores por baixo do topo são o menu do site, iguais em todas as páginas. Estilos e código partilhados em `assets/estilo.css` e `assets/site.js`; `tools/paginas.py` gera as páginas interiores a partir de `tools/base-inicio.html` (a página inicial antiga, que guarda os blocos de serviços, ADN e selos) e de `tools/partes.py`. A página inicial (`index.html`) é escrita à mão.
+O site tem várias páginas (decisão do dono): `index.html`, `servicos.html`, `ferramentas.html`, `sobre.html` e `pedido.html` (contacto: formulário). Os separadores por baixo do topo são o menu do site, iguais em todas as páginas. Estilos e código partilhados em `assets/estilo.css` e `assets/site.js`; `tools/paginas.py` gera as páginas interiores a partir de `tools/base-inicio.html` (a página inicial antiga, que guarda os blocos de serviços, ADN e selos) e de `tools/partes.py`. A página inicial (`index.html`) é escrita à mão.
 
-Ordem do menu (31 dez 2026): Início, Ferramentas, Marketing (`servicos.html`), Abordagem, Sobre, Contacto.
+**Simplicidade (pedido do dono, 31 dez 2026):** o site tem de se perceber logo. **Sem tabelas de preços de ferramentas:** o preço aparece junto de cada serviço, à medida que se desce a página.
+
+Menu: Início, Ferramentas, Marketing (`servicos.html`), Sobre, Contacto. A página Abordagem saiu (`abordagem.html` reencaminha para `sobre.html`); o símbolo e a fotografia do marco passaram para a página Sobre.
 
 ### Secções da página inicial (31 dez 2026)
-1. Topo: frase, quatro papelinhos no tecido, ligação para o WhatsApp.
-2. Quatro exemplos a funcionar: orçamentos, encomendas, marcações, preparação de obra.
+1. Topo: frase, quatro papelinhos no tecido, WhatsApp e ligação para o marketing.
+2. Cinco serviços, cada um com exemplo e preço ao lado: orçamentos, encomendas, marcações, preparação de obra, marketing.
 3. "O seu problema não está aqui? Melhor ainda.": recado em branco que segue pelo WhatsApp.
-4. "Cem botões, e você precisa de três." e "Como costuma correr".
-5. Marketing, como um dos serviços.
-6. Preços de partida, símbolo e contacto.
+4. Como costuma correr (três passos) e contacto.
 
 Números de resultados (fora do site desde 20 dez 2026; se voltarem, só na página de Marketing): 12,6% de taxa de interação média, 7× de alcance para lá dos seguidores, 1 € = 505 pessoas (Meta Business Suite, 8/10 a 6/11/2026, 3 marcas). Sem nomes de clientes, sem totais nem crescimento de seguidores, sem detalhar campanhas.
 
