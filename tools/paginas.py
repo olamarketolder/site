@@ -33,7 +33,7 @@ for h,frase in [('<h3 id="p1">Presença</h3>','Para manter as redes vivas, todas
                 ('<h3 id="p3">Crescimento</h3>','Para chegar a quem ainda não o conhece.')]:
     assert h in planos; planos=planos.replace(h,h+f'\n        <p class="para">{frase}</p>')
 nota=corta('<p class="nota rv">','</p>')
-sites="""<div class="extras-t"><h3>Sites</h3><p>O domínio e o alojamento ficam em seu nome.</p></div>
+sites="""<div class="extras-t"><h3 id="t-sites">Sites</h3><p>O domínio e o alojamento ficam em seu nome.</p></div>
     <ul class="carta">
       <li><a href="pedido.html#site-1"><span>Site de uma página</span><b>250 €</b></a></li>
       <li><a href="pedido.html#site-5"><span>Site até 5 páginas</span><b>400 €</b></a></li>
@@ -55,6 +55,26 @@ servicos=f'''<section aria-labelledby="t-planos">
     {planos}
     <!-- Não indicar "com/sem IVA" até o dono confirmar. -->
     {nota}
+  </div>
+</section>
+
+<section class="verde" id="reportagem" aria-labelledby="t-rep">
+  <div class="w rep">
+    <div>
+      <h2 id="t-rep">Vou ao seu negócio fotografar e filmar</h2>
+      <p>Ninguém escolhe uma oficina ou um restaurante por uma imagem igual a todas as outras. As pessoas querem ver a sua casa, as suas mãos e quem as vai atender.</p>
+      <p>Por isso vou aí, num dia normal de trabalho, e mostro o que se faz de verdade. Faz parte dos planos Presença+ e Crescimento, e também se pode pedir à parte.</p>
+      <p class="preco-s"><b>Desde 120 €</b> <span>uma reportagem, à parte</span></p>
+      <a class="ms" href="pedido.html#reportagem">Pedir uma reportagem</a>
+    </div>
+    <div class="retalho tecido" role="img" aria-label="Papelinho com o plano de uma reportagem: filmar a soldadura, retrato da equipa, a fachada e as mãos a trabalhar.">
+      <div class="papel m3 linhas"><p>Quinta, 10h, serralharia<br>filmar a soldadura<br>retrato da equipa<br>fachada, com boa luz<br>as mãos a trabalhar!</p></div>
+    </div>
+  </div>
+</section>
+
+<section aria-labelledby="t-sites">
+  <div class="w">
 
     {sites}
 

@@ -59,7 +59,9 @@ O fundador é licenciado em Marketing, recebeu **prémios de mérito como melhor
 - **Presença+, 150 €/mês (o pacote a destacar):** 1 publicação por semana, gestão da ficha Google (fotos, horários, novidades), resposta a avaliações, relatório mensal simples.
 - **Crescimento, 250 €/mês:** 2 publicações por semana com vídeo, tudo do Presença+, e-mail marketing mensal, gestão de anúncios (o orçamento dos anúncios é pago pelo cliente diretamente às plataformas).
 
-No esboço (31 dez 2026, proposta por confirmar pelo dono): no Crescimento, uma das 2 publicações é em vídeo e os anúncios são no Meta **ou** no Google, não nos dois. Preços iguais.
+Decidido pelo dono (31 dez 2026): **Presença+ tem 1 vídeo por mês; Crescimento tem 1 vídeo por semana** (uma das 2 publicações); os anúncios são no Meta **ou** no Google, onde fizer mais sentido.
+
+**Reportagem no local (pedido do dono, 31 dez 2026):** ele vai ao negócio fotografar e filmar; é o que o distingue, por isso tem destaque na página de Marketing. No site valoriza-se a ida ao local **sem falar de IA**. Preço à parte **proposto, por confirmar:** desde 120 €.
 
 **Sites e pequenas ajudas**
 - Site de uma página: 250 €
