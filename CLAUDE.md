@@ -56,7 +56,7 @@ Decidido pelo dono (31 dez 2026): **Presença+ tem 1 vídeo por mês; Cresciment
 
 **Reportagem no local (pedido do dono, 31 dez 2026):** ele vai ao negócio fotografar e filmar; é o que o distingue, por isso tem destaque na página de Marketing. No site valoriza-se a ida ao local **sem falar de IA**. **Não se vende à parte** (decisão do dono, 31 dez 2026): só incluída no Presença+ e no Crescimento, sem preço próprio nem opção no formulário. No Crescimento ele vai ao cliente todos os meses. Por agora só texto, sem fotografia.
 
-**Sites e pequenas ajudas**
+**Sites e pequenas ajudas** (todas na página de Marketing, decisão do dono, 31 dez 2026)
 - Site de uma página: 250 €
 - Site até 5 páginas: 400 €
 - Loja online: desde 900 €
