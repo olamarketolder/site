@@ -182,3 +182,6 @@
 @media (max-width:900px){.precos-t + .precos div{grid-template-columns:minmax(0,1fr) auto}}
 @media (max-width:480px){.ferr-lista.tabela li{grid-template-columns:minmax(0,1fr)}.ferr-lista.tabela .pv{grid-column:1;grid-row:auto;text-align:left}
   .precos-t + .precos div{grid-template-columns:minmax(0,1fr)}.precos-t + .precos .v{text-align:left}.precos-t + .precos dd:not(.v){grid-row:auto}}
+/* Marketing: os planos leem-se do mais simples para o mais completo, também no telemóvel */
+.planos .plano{order:0}
+.plano .para{min-height:3.3em;margin-bottom:14px}

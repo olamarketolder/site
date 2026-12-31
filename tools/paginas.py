@@ -29,11 +29,24 @@ arranque=arranque.replace('<div><p class="tag">Pagamento único</p><h3>Arranque<
   '<div><p class="tag">Pagamento único</p><h3>Arranque</h3><p class="para">Para quem está a começar, ou nunca tratou da presença online.</p></div>')
 planos=corta('<div class="planos">','</article>\n    </div>')
 for h,frase in [('<h3 id="p1">Presença</h3>','Para manter as redes vivas, todas as semanas.'),
-                ('<h3 id="p2">Presença+</h3>','Para ser também encontrado e bem avaliado no Google.'),
-                ('<h3 id="p3">Crescimento</h3>','Para chegar a mais gente, com vídeo, e-mail e anúncios.')]:
+                ('<h3 id="p2">Presença+</h3>','Para ser encontrado e bem avaliado no Google.'),
+                ('<h3 id="p3">Crescimento</h3>','Para chegar a quem ainda não o conhece.')]:
     assert h in planos; planos=planos.replace(h,h+f'\n        <p class="para">{frase}</p>')
 nota=corta('<p class="nota rv">','</p>')
-extras=corta('<div class="extras-t rv">','</ul>')
+sites="""<div class="extras-t"><h3>Sites</h3><p>O domínio e o alojamento ficam em seu nome.</p></div>
+    <ul class="carta">
+      <li><a href="pedido.html#site-1"><span>Site de uma página</span><b>250 €</b></a></li>
+      <li><a href="pedido.html#site-5"><span>Site até 5 páginas</span><b>400 €</b></a></li>
+      <li><a href="pedido.html#loja"><span>Loja online</span><b>desde 900 €</b></a></li>
+      <li><a href="pedido.html#manutencao"><span>Manutenção de site</span><b>desde 15 €/mês</b></a></li>
+    </ul>"""
+extras="""<div class="extras-t"><h3>Pequenas ajudas</h3><p>Para juntar a qualquer plano, ou à parte.</p></div>
+    <ul class="carta">
+      <li><a href="pedido.html#kit-avaliacoes"><span>Kit de avaliações Google (QR)</span><b>30 €</b></a></li>
+      <li><a href="pedido.html#menu-qr"><span>Menu digital com QR</span><b>25 €</b></a></li>
+      <li><a href="pedido.html#whatsapp"><span>WhatsApp Business configurado</span><b>30 €</b></a></li>
+      <li><a href="pedido.html#newsletter"><span>Newsletter mensal</span><b>20 €/mês</b></a></li>
+    </ul>"""
 servicos=f'''<section aria-labelledby="t-planos">
   <div class="w">
     <h2 id="t-planos" class="so-leitor">Planos e preços</h2>
@@ -43,17 +56,9 @@ servicos=f'''<section aria-labelledby="t-planos">
     <!-- Não indicar "com/sem IVA" até o dono confirmar. -->
     {nota}
 
-    {extras}
+    {sites}
 
-    <div class="extras-t rv"><h3>Falta-lhe tempo, e não clientes?</h3><p>Então talvez precise de uma ferramenta à medida.</p></div>
-    <ul class="carta rv">
-      <li><a href="ferramentas.html#precos"><span>Orçamentos</span><b>desde 250 €, uma só vez, + 25 €/mês</b></a></li>
-      <li><a href="ferramentas.html#precos"><span>Marcações</span><b>desde 250 €, uma só vez, + 25 €/mês</b></a></li>
-      <li><a href="ferramentas.html#precos"><span>Encomendas</span><b>desde 250 €, uma só vez, + 25 €/mês</b></a></li>
-      <li><a href="ferramentas.html#precos"><span>Preparação de obra</span><b>desde 250 €, uma só vez, + 25 €/mês</b></a></li>
-      <li><a href="ferramentas.html#precos"><span>Outra à medida</span><b>desde 250 €, uma só vez, + 25 €/mês</b></a></li>
-    </ul>
-    <p class="mais rv"><a href="ferramentas.html#demo">Experimentar a demonstração de orçamentos <span aria-hidden="true">→</span></a></p>
+    {extras}
   </div>
 </section>
 
@@ -68,7 +73,7 @@ servicos=f'''<section aria-labelledby="t-planos">
     </div>
     <div class="faq rv">
       <details><summary>Fico preso a um contrato?</summary><p>Não. Pode parar o acompanhamento mensal quando quiser.</p></details>
-      <details><summary>Quem paga os anúncios?</summary><p>No plano Crescimento, eu trato dos anúncios no Meta e no Google. O orçamento dos anúncios é pago por si, diretamente às plataformas.</p></details>
+      <details><summary>Quem paga os anúncios?</summary><p>No plano Crescimento, trato eu dos anúncios, no Meta (Instagram e Facebook) ou no Google, conforme o negócio. O orçamento dos anúncios é pago por si, diretamente às plataformas.</p></details>
       <details><summary>O domínio e o alojamento do site ficam em nome de quem?</summary><p>Sempre em seu nome. Se ainda não tiver domínio, trato do registo no Arranque, sem custo de serviço; só paga o valor anual do domínio (e do alojamento, se tiver site). O site e o domínio são sempre seus.</p></details>
       <details><summary>Não sei que plano escolher. E agora?</summary><p>Peça uma proposta e escolha “Ainda não sei”. Vejo o que já existe online e sugiro o que faz sentido para o seu negócio, sem compromisso.</p></details>
     </div>
