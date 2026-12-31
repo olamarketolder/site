@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Pedir proposta · Marketolder</title>
-<meta name="description" content="Diga-nos o que procura e o nome do seu negócio. Respondemos em 24 horas, sem compromisso.">
+<meta name="description" content="Conte-me o que lhe rouba tempo no seu negócio. Respondo em 24 horas, sem compromisso.">
 <link rel="canonical" href="https://marketolder.pt/pedido.html">
 <meta name="theme-color" content="#1E3A2F">
 <meta name="format-detection" content="telephone=no">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_PT">
 <meta property="og:title" content="Pedir proposta · Marketolder">
-<meta property="og:description" content="Respondemos em 24 horas com o que vimos online, sem compromisso.">
+<meta property="og:description" content="Respondo em 24 horas, sem compromisso.">
 <meta property="og:image" content="https://marketolder.pt/assets/partilha.png">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
@@ -116,9 +116,9 @@ input:focus,select:focus,textarea:focus{outline:none;border-color:var(--verde);b
 <nav class="separadores" id="separadores" aria-label="Páginas do site">
   <ol>
     <li><a href="./"><span class="n" aria-hidden="true"></span><span class="t">Início</span></a></li>
-    <li><a href="abordagem.html"><span class="n" aria-hidden="true"></span><span class="t">Abordagem</span></a></li>
-    <li><a href="servicos.html"><span class="n" aria-hidden="true"></span><span class="t">Serviços</span></a></li>
     <li><a href="ferramentas.html"><span class="n" aria-hidden="true"></span><span class="t">Ferramentas</span></a></li>
+    <li><a href="servicos.html"><span class="n" aria-hidden="true"></span><span class="t">Marketing</span></a></li>
+    <li><a href="abordagem.html"><span class="n" aria-hidden="true"></span><span class="t">Abordagem</span></a></li>
     <li><a href="sobre.html"><span class="n" aria-hidden="true"></span><span class="t">Sobre</span></a></li>
     <li><a href="pedido.html" aria-current="page"><span class="n" aria-hidden="true"></span><span class="t">Contacto</span></a></li>
     <li class="indicador" aria-hidden="true"></li>
@@ -130,15 +130,15 @@ input:focus,select:focus,textarea:focus{outline:none;border-color:var(--verde);b
   <div class="w grelha">
     <div class="intro entra">
       <p class="rot">Pedido de proposta</p>
-      <h1>Vamos começar <em>pelo seu negócio.</em></h1>
-      <p class="lead">Diga-nos quem é e o que procura. Em 24 horas respondemos com o que vimos online e o passo seguinte, sem compromisso.</p>
+      <h1>Conte-me o que lhe rouba tempo.</h1>
+      <p class="lead">Diga-me quem é e o que o atrasa. Se o que lhe falta são clientes, diga também. Respondo em 24 horas, sem compromisso.</p>
 
       <div class="resumo" id="resumo" aria-live="polite">
         <p class="tag" id="r-tag">A sua escolha</p>
         <h2 id="r-nome">Ainda não sei</h2>
         <p class="preco" id="r-preco"></p>
         <ul id="r-itens" hidden></ul>
-        <p class="ajuda" id="r-ajuda">Sem problema. Conte-nos um pouco sobre o seu negócio e sugerimos o que faz sentido.</p>
+        <p class="ajuda" id="r-ajuda">Sem problema. Conte-me um pouco sobre o seu negócio e sugiro o que faz sentido.</p>
       </div>
 
       <ul class="garantias">
@@ -163,10 +163,17 @@ input:focus,select:focus,textarea:focus{outline:none;border-color:var(--verde);b
         <div class="campo todo">
           <label for="servico">Serviço</label>
           <select id="servico" name="Serviço">
-            <optgroup label="Para começar">
+            <optgroup label="Ferramentas à medida">
+              <option value="ferramenta">Ferramenta à medida · desde 250 € + mensalidade desde 25 €</option>
+              <option value="orcamentos">Orçamentos</option>
+              <option value="encomendas">Encomendas</option>
+              <option value="obra">Preparação de obra</option>
+              <option value="agendamento">Marcações online · 50 € + 20 €/mês</option>
+            </optgroup>
+            <optgroup label="Marketing, para começar">
               <option value="arranque">Arranque · 150 €</option>
             </optgroup>
-            <optgroup label="Mensalidades">
+            <optgroup label="Marketing, todos os meses">
               <option value="presenca">Presença · 100 €/mês</option>
               <option value="presenca-mais">Presença+ · 150 €/mês</option>
               <option value="crescimento">Crescimento · 250 €/mês</option>
@@ -180,11 +187,6 @@ input:focus,select:focus,textarea:focus{outline:none;border-color:var(--verde);b
               <option value="menu-qr">Menu digital com QR · 25 €</option>
               <option value="whatsapp">WhatsApp Business configurado · 30 €</option>
               <option value="newsletter">Newsletter mensal · 20 €/mês</option>
-            </optgroup>
-            <optgroup label="Ferramentas para o seu negócio">
-              <option value="orcamentos">Software de orçamentos · desde 250 € + mensalidade desde 25 €</option>
-              <option value="agendamento">Agendamento online · 50 € + 20 €/mês</option>
-              <option value="ferramenta">Outra ferramenta à medida</option>
             </optgroup>
             <optgroup label="Outro">
               <option value="duvida" selected>Ainda não sei, quero uma sugestão</option>
@@ -214,14 +216,14 @@ input:focus,select:focus,textarea:focus{outline:none;border-color:var(--verde);b
         </div>
         <div class="campo todo">
           <label for="mensagem">Mensagem <span class="op">(opcional)</span></label>
-          <textarea id="mensagem" name="Mensagem" placeholder="Por exemplo: tenho um café no centro e ainda não apareço no Google."></textarea>
+          <textarea id="mensagem" name="Mensagem" placeholder="Por exemplo: tenho uma serralharia e passo as noites a fazer orçamentos."></textarea>
         </div>
 
         <div class="aviso-envio" id="aviso" role="alert" tabindex="-1" hidden>
           <p><strong>O envio automático está indisponível neste momento.</strong> O seu pedido não se perde: envie-o já pelo WhatsApp, com tudo preenchido, ou escreva para <a href="mailto:ola@marketolder.pt">ola@marketolder.pt</a>.</p>
           <a class="btn btn-wa" id="aviso-wa" href="https://wa.me/351913499910" target="_blank" rel="noopener">Enviar este pedido pelo WhatsApp <span class="seta" aria-hidden="true">→</span></a>
         </div>
-        <p class="rgpd">Usamos estes dados apenas para responder ao seu pedido.</p>
+        <p class="rgpd">Os seus dados servem apenas para responder ao seu pedido.</p>
         <div class="acoes">
           <button class="btn" type="submit" id="enviar">Enviar pedido <span class="seta" aria-hidden="true">→</span></button>
           <span class="alt-email">ou <a href="mailto:ola@marketolder.pt">ola@marketolder.pt</a> · <a href="tel:+351913499910">+351 913 499 910</a> · <a href="https://wa.me/351913499910?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Marketolder." target="_blank" rel="noopener">WhatsApp</a></span>
@@ -231,7 +233,7 @@ input:focus,select:focus,textarea:focus{outline:none;border-color:var(--verde);b
       <div class="enviado" id="enviado" tabindex="-1" hidden>
         <svg viewBox="-170 -100 340 190" aria-hidden="true" style="color:var(--verde)"><use href="#leque" x="-170" y="-100" width="340" height="190"/></svg>
         <h2>Pedido <em>enviado.</em></h2>
-        <p id="enviado-txt">Obrigado. Respondemos em 24 horas, com o que vimos online e o passo seguinte.</p>
+        <p id="enviado-txt">Obrigado. Respondo em 24 horas, com o passo seguinte.</p>
         <a class="btn" href="./">Voltar ao site</a>
       </div>
     </div>
@@ -273,10 +275,12 @@ input:focus,select:focus,textarea:focus{outline:none;border-color:var(--verde);b
     'menu-qr':{tag:'Extra',nome:'Menu digital com QR',preco:'25 €'},
     'whatsapp':{tag:'Extra',nome:'WhatsApp Business configurado',preco:'30 €'},
     'newsletter':{tag:'Extra',nome:'Newsletter mensal',preco:'20 €/mês'},
-    'orcamentos':{tag:'Ferramenta',nome:'Software de orçamentos',preco:'desde 250 € + mensalidade desde 25 €',itens:['Feito com os seus produtos e preços','Propostas com a sua imagem, em PDF','No computador ou no telemóvel','Alojamento, atualizações e apoio na mensalidade']},
-    'agendamento':{tag:'Ferramenta',nome:'Agendamento online',preco:'50 € + 20 €/mês'},
-    'ferramenta':{tag:'Ferramenta',nome:'Ferramenta à medida',preco:'',ajuda:'Conte-nos que tarefa lhe rouba tempo e como a faz hoje. Respondemos com uma proposta, sem compromisso.'},
-    'duvida':{tag:'A sua escolha',nome:'Ainda não sei',preco:'',ajuda:'Sem problema. Conte-nos um pouco sobre o seu negócio e sugerimos o que faz sentido.'}
+    'orcamentos':{tag:'Ferramenta à medida',nome:'Orçamentos',preco:'desde 250 € + mensalidade desde 25 €',itens:['Com os seus produtos e preços','Propostas com a sua imagem, em PDF','No computador ou no telemóvel','Manutenção, atualizações e apoio na mensalidade']},
+    'encomendas':{tag:'Ferramenta à medida',nome:'Encomendas',preco:'desde 250 € + mensalidade desde 25 €',itens:['Lista por dia e por hora','Total do que é preciso preparar','Manutenção, atualizações e apoio na mensalidade']},
+    'obra':{tag:'Ferramenta à medida',nome:'Preparação de obra',preco:'desde 250 € + mensalidade desde 25 €',itens:['Material e quantidades para cada obra','Lista para riscar antes de arrancar','Manutenção, atualizações e apoio na mensalidade']},
+    'agendamento':{tag:'Ferramenta',nome:'Marcações online',preco:'50 € + 20 €/mês'},
+    'ferramenta':{tag:'Ferramenta',nome:'Ferramenta à medida',preco:'desde 250 € + mensalidade desde 25 €',ajuda:'Conte-me que tarefa lhe rouba tempo e como a faz hoje. Respondo com uma proposta, sem compromisso.'},
+    'duvida':{tag:'A sua escolha',nome:'Ainda não sei',preco:'',ajuda:'Sem problema. Conte-me um pouco sobre o seu negócio e sugiro o que faz sentido.'}
   };
   var $=function(id){return document.getElementById(id)};
   var sel=$('servico'), form=$('form');
@@ -300,7 +304,7 @@ input:focus,select:focus,textarea:focus{outline:none;border-color:var(--verde);b
 
   function concluido(nome){
     form.hidden=true; $('enviado').hidden=false;
-    if(nome) $('enviado-txt').textContent='Obrigado, '+nome+'. Respondemos em 24 horas, com o que vimos online e o passo seguinte.';
+    if(nome) $('enviado-txt').textContent='Obrigado, '+nome+'. Respondo em 24 horas, com o passo seguinte.';
     $('enviado').focus();
   }
 

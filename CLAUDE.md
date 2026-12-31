@@ -12,7 +12,9 @@ Este repositório é o site da **Marketolder**, uma marca de serviços de market
 ## Marca
 - **Nome:** Marketolder (escreve-se assim, sem H). No logótipo, em maiúsculas espaçadas: MARKETOLDER.
 - **Assinatura (desde 20 dez 2026):** "Feito à medida para pequenos negócios" (substitui "Marketing para pequenos negócios").
-- **Proposta de valor:** "Feito à medida do seu negócio." Antes de propor seja o que for, ver como o negócio trabalha; depois fazer o que falta (presença online, imagem ou uma ferramenta à medida). Na página inicial fala o Luís, na 1.ª pessoa.
+- **O que somos (decisão do dono, 31 dez 2026):** o serviço principal são **soluções à medida** que poupam tempo ao cliente (orçamentos, encomendas, marcações, preparação de obra, o que fizer falta). **O marketing é um dos serviços, não o principal.** Explica-se sempre com exemplos concretos, nunca com "soluções personalizadas" em abstrato.
+- **Frase do topo (proposta, por confirmar pelo dono):** "Diga-me o que lhe rouba tempo. Faço-lhe a ferramenta à medida." Fala o Luís, na 1.ª pessoa do singular, em todo o site.
+- **Pagamento das ferramentas (sempre igual):** um valor de criação e uma mensalidade (manutenção, atualizações e apoio). Ficam alojadas em marketolder.pt e o cliente entra com um código. **Não prometer no site que o acesso é seguro ou privado** enquanto o código for verificado só no navegador.
 - Não mostrar no site o caso da ferramenta feita para um cliente (nem anonimizado) até o dono decidir.
 - **Posicionamento (indicação do dono):** **autenticidade**. Não somos "virais" nem caçadores de tendências: cada marca é única, tem o seu ADN, e o nosso trabalho é trabalhar a sua identidade e promover a sua autenticidade, porque é isso que liga as pessoas às marcas.
 - **Personalidade:** sóbria, competente, próxima, sólida. Estilo **Old Money**: elegância discreta, nada de espalhafato, nada de "growth hacking", nada de emojis.
@@ -37,6 +39,7 @@ O dono achava que o site "parecia feito por IA". Evitar: fundo marfim + serifa d
 - **Títulos:** Young Serif (400, direita, nunca itálico). **Texto:** Libre Franklin (300 a 700). **Nome no logótipo e legendas:** Libre Caslon Text, maiúsculas espaçadas só no logótipo. Fontes em `assets/fonts`.
 - **Imagem:** a fotografia real do marco do Caminho de Santiago (granito, vieira em azulejo, seta amarela), de banco de imagens com licença, sem crédito (decisão do dono). No topo aparece como uma prova impressa, ligeiramente inclinada, com a legenda "Caminho de Santiago. Daqui nasceu o símbolo."
 - **Chamada à ação:** sem botão no topo; uma linha sublinhada a amarelo, "Mande-me uma mensagem pelo WhatsApp.", com "Quem responde sou eu, o Luís." por baixo.
+- **Papelinhos e tecido (31 dez 2026, em pré-visualização):** old money dos anos 90. Papelinhos escritos à mão (Reenie Beanie, La Belle Aurore, Nothing You Could Do) sobre retalhos de tecido "tattersall" com borda aos biquinhos; cada exemplo mostra o papelinho e a ferramenta que o substitui, com a cor do negócio (castanho, bordeaux, azul-marinho, azeitona). Estilos em `assets/solucoes.css`, exemplos em `assets/solucoes.js`. Negócios e preços dos exemplos são inventados e isso está dito na página.
 - Sem animações de entrada. Os estilos da linha nova estão no fim de `assets/estilo.css`.
 
 ### Tom de voz
@@ -79,21 +82,17 @@ Domínio e alojamento, quando necessários, ficam em nome e a cargo do cliente; 
 ## Estrutura
 O site tem várias páginas (decisão do dono): `index.html` (página inicial, com todas as secções abaixo em versão resumida e ligações "Saber mais"), `abordagem.html`, `servicos.html`, `ferramentas.html`, `sobre.html` e `pedido.html` (contacto: formulário). Os separadores por baixo do topo são o menu do site, iguais em todas as páginas. Estilos e código partilhados em `assets/estilo.css` e `assets/site.js`; `tools/paginas.py` gera as páginas interiores a partir de `tools/base-inicio.html` (a página inicial antiga, que guarda os blocos de serviços, ADN e selos) e de `tools/partes.py`. A página inicial (`index.html`) é escrita à mão.
 
-### Secções da página inicial
-1. **Topo:** símbolo animado + "O seu negócio, encontrado." + subtítulo + botões "Começar por 150 €" e "Ver serviços".
-2. **O problema:** "Se não está no Google, não existe." Mapa e confiança: fotos, horário, avaliações.
-2b. **Autenticidade:** "Não há duas marcas iguais." ADN de cada negócio, três princípios (identidade antes de tendências, feito à medida, ligação verdadeira), cinco leques diferentes com o feixe camel sempre ao centro.
-3. **Serviços:** Arranque + 3 mensalidades (Presença+ destacado) + extras.
-4. **Como funciona:** Conversa e diagnóstico → Arranque → Acompanhamento (pode parar quando quiser).
-5. **Resultados em números:** **sem nomes de clientes** e **sem totais de seguidores**. Números reais, tirados do Meta Business Suite pelo dono a 7 nov 2026 (últimos 30 dias, 8/10–6/11/2026, 3 marcas). Mostrar a secção (retirar `hidden`) com estes três valores e esta redação:
-   - **12,6%** · "Taxa de interação média nas redes sociais" (redação pedida pelo dono) (média das 3 marcas: 13,9%, 4,6% e 19,2%; interações ÷ alcance).
-   - **7×** · "Alcance para lá dos seguidores, sem anúncios" (7 700 pessoas alcançadas organicamente por páginas com cerca de 1 000 seguidores).
-   - **1 € = 505 pessoas** · "Por cada euro investido em anúncios pagos". **Não detalhar a campanha** (nada de "um anúncio de 18 € chegou a 9 100 pessoas"): indicação do dono, porque há campanhas com resultados diferentes. Origem interna: anúncio de 18 € com 9 100 pessoas alcançadas, out–nov 2026.
-   - Reforçar que são números reais (indicação do dono): selo "Dados reais" e nota "Últimos 30 dias das marcas que acompanhamos, retirados do Meta Business Suite."
-   - **NÃO usar crescimento de seguidores** (valores fracos, +1% a +3%). Esse lugar passa a ser o "1 € = 505 pessoas".
-6. **Sobre:** marketing feito por quem o estudou a sério (licenciatura, prémios de mérito como melhor aluno, mais de 200 horas de formação em marketing digital).
-7. **Contacto:** "Vamos pôr o seu negócio no mapa?" + botão para o formulário (`pedido.html`), ola@marketolder.pt, telefone **+351 913 499 910** e WhatsApp (mesmo número; por agora é o número pessoal do dono, que o pode trocar mais tarde por um número da empresa). Promessa: resposta em 24 horas com o que vimos online, sem compromisso.
-8. **Rodapé:** símbolo, Braga · Portugal, e-mail, telefone, WhatsApp, ©.
+Ordem do menu (31 dez 2026): Início, Ferramentas, Marketing (`servicos.html`), Abordagem, Sobre, Contacto.
+
+### Secções da página inicial (31 dez 2026)
+1. Topo: frase, quatro papelinhos no tecido, ligação para o WhatsApp.
+2. Quatro exemplos a funcionar: orçamentos, encomendas, marcações, preparação de obra.
+3. "O seu problema não está aqui? Melhor ainda.": recado em branco que segue pelo WhatsApp.
+4. "Cem botões, e você precisa de três." e "Como costuma correr".
+5. Marketing, como um dos serviços.
+6. Preços de partida, símbolo e contacto.
+
+Números de resultados (fora do site desde 20 dez 2026; se voltarem, só na página de Marketing): 12,6% de taxa de interação média, 7× de alcance para lá dos seguidores, 1 € = 505 pessoas (Meta Business Suite, 8/10 a 6/11/2026, 3 marcas). Sem nomes de clientes, sem totais nem crescimento de seguidores, sem detalhar campanhas.
 
 ## Fator "uau" (prioridade)
 - **Animação do leque no topo:** o feixe central dourado dispara primeiro, os outros abrem-se em leque um a um com ligeiro "overshoot", e um brilho camel suave cresce por trás, como um nascer do sol. Depois, o nome surge com o espaçamento das letras a fechar.

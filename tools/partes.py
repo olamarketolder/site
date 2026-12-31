@@ -1,5 +1,5 @@
 # Fragmentos partilhados para gerar as páginas
-TABS=[('./','Início','inicio'),('abordagem.html','Abordagem','abordagem'),('servicos.html','Serviços','servicos'),('ferramentas.html','Ferramentas','ferramentas'),('sobre.html','Sobre','sobre'),('pedido.html','Contacto','contacto')]
+TABS=[('./','Início','inicio'),('ferramentas.html','Ferramentas','ferramentas'),('servicos.html','Marketing','servicos'),('abordagem.html','Abordagem','abordagem'),('sobre.html','Sobre','sobre'),('pedido.html','Contacto','contacto')]
 def separadores(atual):
     lis=[]
     for href,t,k in TABS:
@@ -78,6 +78,7 @@ def head(titulo,desc,url,extra=''):
 <link rel="preload" href="assets/fonts/young-serif.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/libre-franklin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/estilo.css">
+<link rel="stylesheet" href="assets/solucoes.css">
 {extra}</head>
 '''
 CTA='''<section class="verde fim" aria-labelledby="t-cta">

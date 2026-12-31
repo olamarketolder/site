@@ -45,9 +45,9 @@ servicos=f'''<section aria-labelledby="t-planos">
 
     {extras}
 
-    <div class="extras-t rv"><h3>Ferramentas para o seu negócio</h3><p>Feitas à medida, com uma pequena mensalidade.</p></div>
+    <div class="extras-t rv"><h3>Falta-lhe tempo, e não clientes?</h3><p>Então talvez precise de uma ferramenta à medida.</p></div>
     <ul class="carta rv">
-      <li><a href="ferramentas.html#orcamentos"><span>Software de orçamentos</span><b>desde 250 € + mensalidade desde 25 €</b></a></li>
+      <li><a href="ferramentas.html"><span>Ferramenta à medida</span><b>desde 250 € + mensalidade desde 25 €</b></a></li>
       <li><a href="pedido.html#agendamento"><span>Agendamento online</span><b>50 € + 20 €/mês</b></a></li>
     </ul>
     <p class="mais rv"><a href="ferramentas.html#demo">Experimentar a demonstração de orçamentos <span aria-hidden="true">→</span></a></p>
@@ -61,53 +61,49 @@ servicos=f'''<section aria-labelledby="t-planos">
     <div class="cab rv">
       <p class="rot">Dúvidas frequentes</p>
       <h2 id="t-faq">Antes de <em>começar.</em></h2>
-      <p class="lead">Se a sua pergunta não estiver aqui, escreva-nos. Respondemos em 24 horas.</p>
+      <p class="lead">Se a sua pergunta não estiver aqui, escreva-me. Respondo em 24 horas.</p>
     </div>
     <div class="faq rv">
       <details><summary>Fico preso a um contrato?</summary><p>Não. Pode parar o acompanhamento mensal quando quiser.</p></details>
-      <details><summary>Quem paga os anúncios?</summary><p>No plano Crescimento, nós gerimos os anúncios no Meta e no Google. O orçamento dos anúncios é pago por si, diretamente às plataformas.</p></details>
-      <details><summary>O domínio e o alojamento do site ficam em nome de quem?</summary><p>Sempre em seu nome. Se ainda não tiver domínio, tratamos do registo no Arranque, sem custo de serviço; só paga o valor anual do domínio (e do alojamento, se tiver site). O site e o domínio são sempre seus.</p></details>
-      <details><summary>Não sei que plano escolher. E agora?</summary><p>Peça uma proposta e escolha “Ainda não sei”. Vemos o que já existe online e sugerimos o que faz sentido para o seu negócio, sem compromisso.</p></details>
+      <details><summary>Quem paga os anúncios?</summary><p>No plano Crescimento, eu trato dos anúncios no Meta e no Google. O orçamento dos anúncios é pago por si, diretamente às plataformas.</p></details>
+      <details><summary>O domínio e o alojamento do site ficam em nome de quem?</summary><p>Sempre em seu nome. Se ainda não tiver domínio, trato do registo no Arranque, sem custo de serviço; só paga o valor anual do domínio (e do alojamento, se tiver site). O site e o domínio são sempre seus.</p></details>
+      <details><summary>Não sei que plano escolher. E agora?</summary><p>Peça uma proposta e escolha “Ainda não sei”. Vejo o que já existe online e sugiro o que faz sentido para o seu negócio, sem compromisso.</p></details>
     </div>
   </div>
 </section>
 '''
-pagina('servicos.html','Serviços e preços · Marketolder',
+pagina('servicos.html','Marketing para pequenos negócios · Marketolder',
   'Arranque por 150 €, mensalidades desde 100 €/mês e extras à medida: ficha Google, redes sociais, identidade visual, sites e lojas online para pequenos negócios em Braga.',
-  'servicos.html','servicos','Serviços','Comece simples. <em>Cresça quando quiser.</em>',
-  'Um arranque único para pôr tudo de pé. Depois, se quiser, um acompanhamento mensal ao ritmo do seu negócio. Preços claros, sem letras pequenas.',servicos)
+  'servicos.html','servicos','Marketing','Quando o que falta são clientes.',
+  'O marketing é um dos serviços que faço. Um arranque para pôr tudo de pé e, se quiser, um acompanhamento todos os meses, ao ritmo do seu negócio.',servicos)
 
 # ---------- ABORDAGEM ----------
 adn=corta('<figure class="adn rv">','</figure>')
 princ=corta('<ul class="principios">','</ul>')
-abordagem=f'''<section aria-labelledby="t-manif">
+abordagem=f'''<section id="como" aria-labelledby="t-como">
   <div class="w">
-    <div class="aut-topo">
-      <div class="cab rv">
-        <p class="rot">Autenticidade</p>
-        <h2 id="t-manif">Ser visto é fácil. <em>Ser reconhecido</em> é outra coisa.</h2>
-      </div>
-      <blockquote class="frase rv"><p>Uma tendência dura uma semana. <em>Uma marca autêntica fica.</em></p></blockquote>
-    </div>
-    <div class="texto rv" style="margin-top:clamp(40px,5vw,64px)">
-      <p>Um café não é igual a outro café. Uma oficina de confiança não fala como uma loja de roupa. Antes de publicar seja o que for, procuramos perceber o que torna o seu negócio diferente.</p>
-      <p>Seguimos as tendências com atenção, mas só as usamos quando servem a sua marca. O objetivo não é um momento viral: é que as pessoas o reconheçam, confiem em si e voltem.</p>
-    </div>
-
-    {adn}
-
-    {princ}
+    <div class="cab"><h2 id="t-como">Primeiro ver, depois fazer</h2></div>
+    <ol class="passos-d">
+      <li><div><h3>Ver como trabalha</h3><p>Conta-me o seu dia. Se fizer sentido, vou ao negócio ver como se faz um orçamento, como entra uma encomenda, onde é que se perde tempo.</p></div>
+        <ul class="lista plano-lista"><li>Por mensagem, ao telefone ou ao vivo</li><li>Resposta em 24 horas</li><li>Sem compromisso</li></ul></li>
+      <li><div><h3>Dizer o que resolvia</h3><p>Pode ser uma ferramenta, pode ser marketing, podem ser as duas coisas. Se não fizer falta nada, também lho digo.</p></div>
+        <ul class="lista plano-lista"><li>Em português claro</li><li>Preço fechado antes de começar</li></ul></li>
+      <li><div><h3>Fazer e afinar consigo</h3><p>Experimenta no dia a dia e diz-me o que não está bem. É aí que uma coisa feita à medida se distingue de uma comprada pronta.</p></div>
+        <ul class="lista plano-lista"><li>Com a sua marca e os seus nomes</li><li>Aprova tudo antes de sair</li></ul></li>
+      <li><div><h3>Ficar por perto</h3><p>O negócio muda e o que fiz muda com ele. A mensalidade serve para isso.</p></div>
+        <ul class="lista plano-lista"><li>Manutenção, atualizações e apoio nas ferramentas</li><li>Trabalho todos os meses no marketing</li></ul></li>
+    </ol>
+    <p class="mais"><a href="./#exemplos">Ver quatro exemplos</a></p>
   </div>
 </section>
 
 <section class="verde" aria-labelledby="t-adn">
   <div class="w duas">
-    <div class="cab rv">
-      <p class="rot">O ADN da sua marca</p>
-      <h2 id="t-adn">Primeiro ouvimos. <em>Depois criamos.</em></h2>
-      <p class="lead">Tudo o que descobrimos fica num guia de identidade visual, entregue no Arranque, para que cada publicação seja reconhecível como sua.</p>
+    <div class="cab">
+      <h2 id="t-adn">E quando é marketing, começa-se pela pessoa</h2>
+      <p class="lead">Um café não é igual a outro café. Antes de publicar seja o que for, procuro o que torna o seu negócio diferente, e isso fica escrito num guia de identidade.</p>
     </div>
-    <ul class="pontos-l rv">
+    <ul class="pontos-l">
       <li><h3>A história</h3><p>Como começou e porquê. É muitas vezes o que mais aproxima as pessoas.</p></li>
       <li><h3>As pessoas</h3><p>Quem atende, quem faz, quem está por trás do balcão.</p></li>
       <li><h3>A maneira de fazer</h3><p>Aquilo que faz melhor do que ninguém na sua rua.</p></li>
@@ -116,31 +112,21 @@ abordagem=f'''<section aria-labelledby="t-manif">
   </div>
 </section>
 
-<section id="como" aria-labelledby="t-como">
+<section aria-labelledby="t-manif">
   <div class="w">
-    <div class="cab rv">
-      <p class="rot">Como funciona</p>
-      <h2 id="t-como">Três passos. <em>Nenhuma surpresa.</em></h2>
+    <div class="aut-topo">
+      <div class="cab"><h2 id="t-manif">Não há duas marcas iguais</h2></div>
+      <div class="texto"><p>Sigo as tendências com atenção, mas só as uso quando servem a sua marca. O objetivo não é um momento viral: é que as pessoas o reconheçam, confiem em si e voltem.</p></div>
     </div>
-    <ol class="passos-d">
-      <li class="rv"><span class="num" aria-hidden="true">I</span>
-        <div><h3>Conversa e diagnóstico</h3><p>Conhecemos o seu negócio e fazemos um diagnóstico do que já existe online: o que funciona e o que falta.</p></div>
-        <ul class="lista plano-lista"><li>Google, redes sociais e site, se existir</li><li>Resposta em 24 horas</li><li>Sem compromisso</li></ul></li>
-      <li class="rv"><span class="num" aria-hidden="true">II</span>
-        <div><h3>Arranque</h3><p>Pomos tudo de pé, com a sua identidade. Pagamento único de 150 €.</p></div>
-        <ul class="lista plano-lista"><li>Ficha Google criada e otimizada</li><li>Criação de redes sociais: Instagram, Facebook e TikTok</li><li>Logótipo e animação do logótipo</li><li>Guia de identidade visual</li><li>Primeira publicação</li></ul></li>
-      <li class="rv"><span class="num" aria-hidden="true">III</span>
-        <div><h3>Acompanhamento</h3><p>Se quiser, continuamos todos os meses, no plano que fizer sentido: Presença, Presença+ ou Crescimento.</p></div>
-        <ul class="lista plano-lista"><li>Publicações todas as semanas</li><li>Relatório mensal simples, no Presença+ e no Crescimento</li><li>Pode parar quando quiser</li></ul></li>
-    </ol>
-    <p class="mais rv"><a href="servicos.html">Ver planos e preços <span aria-hidden="true">→</span></a></p>
+    {adn}
+    <p class="mais"><a href="servicos.html">Ver os serviços de marketing</a></p>
   </div>
 </section>
 '''
 pagina('abordagem.html','Abordagem · Marketolder',
-  'Não há duas marcas iguais. Trabalhamos a identidade de cada negócio e promovemos a sua autenticidade, porque é isso que liga as pessoas às marcas.',
-  'abordagem.html','abordagem','Abordagem','Não há duas marcas <em>iguais.</em>',
-  'Cada negócio tem o seu ADN: a história, as pessoas, a maneira de fazer. O nosso trabalho é encontrá-lo e mostrá-lo, com cuidado, em tudo o que publicamos.',abordagem)
+  'Primeiro vejo como o negócio trabalha, depois faço o que falta: uma ferramenta à medida, marketing, ou as duas coisas. Pequenos negócios em Braga.',
+  'abordagem.html','abordagem','Abordagem','Antes de fazer, vou ver.',
+  'Um bom alfaiate não começa pelo tecido, começa pela fita métrica. Aqui é igual: só depois de perceber como trabalha é que lhe digo o que faz falta.',abordagem)
 
 # ---------- SOBRE ----------
 selos=corta('<ul class="selos rv">','</ul>')
@@ -148,11 +134,11 @@ sobre=f'''<section aria-labelledby="t-quem">
   <div class="w duas">
     <div class="cab rv">
       <p class="rot">A Marketolder</p>
-      <h2 id="t-quem">O cuidado de uma grande marca, <em>à medida do seu negócio.</em></h2>
+      <h2 id="t-quem">O cuidado de uma grande empresa, à medida da sua</h2>
     </div>
     <div class="texto rv">
-      <p>A Marketolder faz marketing para pequenos negócios locais, sobretudo na zona de Braga. Cafés, restaurantes, cabeleireiros, oficinas, clínicas e lojas que merecem ser encontrados por quem os procura.</p>
-      <p>Nasceu de uma licenciatura em Marketing levada com rigor, e de uma convicção simples: o pequeno negócio merece o mesmo cuidado que uma grande marca. Cada publicação tem um porquê. Cada mês, um relatório simples e claro.</p>
+      <p>A Marketolder faz soluções à medida para pequenos negócios, sobretudo na zona de Braga. Umas vezes é uma ferramenta que poupa horas de papelada, outras é o marketing que traz clientes. Depende do que o negócio precisa.</p>
+      <p>Começou pelo marketing. Ao trabalhar de perto com pequenos negócios, percebe-se que muitas vezes o que falta não são clientes, é tempo. As ferramentas à medida nasceram daí.</p>
     </div>
   </div>
 </section>
@@ -171,7 +157,7 @@ sobre=f'''<section aria-labelledby="t-quem">
       <p class="rot">Quem está por trás</p>
       <h2 id="t-fundador">Uma cara conhecida, <em>uma equipa à medida.</em></h2>
       <div class="texto">
-        <p>A Marketolder é conduzida por Luís Torres, licenciado em Marketing, em Braga. É o seu ponto de contacto, da primeira conversa ao relatório de cada mês.</p>
+        <p>A Marketolder é conduzida por Luís Torres, licenciado em Marketing, em Braga. É o seu ponto de contacto, da primeira conversa ao apoio de todos os meses.</p>
         <p>Quando o trabalho o pede, juntam-se profissionais de confiança, como fotógrafos. Cada negócio tem a equipa de que precisa, nem mais nem menos.</p>
       </div>
       <p class="assina"><span class="nome">Luís Torres</span><span class="cargo">Fundador</span></p>
@@ -193,26 +179,26 @@ sobre=f'''<section aria-labelledby="t-quem">
   <div class="w duas">
     <div class="cab rv">
       <p class="rot">Como trabalhamos</p>
-      <h2 id="t-valores">O que pode <em>esperar de nós.</em></h2>
+      <h2 id="t-valores">O que pode esperar</h2>
     </div>
     <ul class="pontos-l rv">
-      <li><h3>Clareza</h3><p>Falamos sem jargão. Os relatórios leem-se num instante e dizem o que interessa.</p></li>
-      <li><h3>Proximidade</h3><p>Estamos em Braga e respondemos em 24 horas.</p></li>
+      <li><h3>Clareza</h3><p>Sem palavras difíceis. Percebe o que está a pagar e para que serve.</p></li>
+      <li><h3>Proximidade</h3><p>A Marketolder está em Braga e a resposta chega em 24 horas.</p></li>
       <li><h3>Rigor</h3><p>Método, não improviso. Cada passo tem uma razão de ser.</p></li>
-      <li><h3>Liberdade</h3><p>Sem amarras: pode parar o acompanhamento quando quiser.</p></li>
+      <li><h3>Liberdade</h3><p>O marketing não tem contrato de permanência: pode parar quando quiser.</p></li>
     </ul>
   </div>
 </section>
 '''
 pagina('sobre.html','Sobre · Marketolder',
-  'Feito à medida para pequenos negócios em Braga, por por quem o estudou a sério: licenciatura em Marketing, prémios de mérito como melhor aluno e mais de 200 horas de formação em marketing digital.',
-  'sobre.html','sobre','Sobre','Marketing feito por quem <em>o estudou a sério.</em>',
-  'Sobriedade, método e proximidade, ao serviço de negócios que querem ser bem tratados.',sobre)
+  'Ferramentas à medida e marketing para pequenos negócios em Braga. Quem está por trás da Marketolder: Luís Torres, licenciado em Marketing.',
+  'sobre.html','sobre','Sobre','Soluções à medida, feitas por quem o ouve.',
+  'Uma marca de Braga, para negócios que querem trabalhar melhor e ser bem tratados.',sobre)
 # ---------- FERRAMENTAS ----------
 fcorpo=open('tools/ferramentas_corpo.html',encoding='utf-8').read()
 pagina('ferramentas.html','Ferramentas para o seu negócio · Marketolder',
-  'Software de orçamentos, agendamento online e outras ferramentas à medida para pequenos negócios em Braga. Experimente a demonstração: um orçamento pronto em dois minutos.',
-  'ferramentas.html','ferramentas','Ferramentas','Ferramentas para o seu <em>negócio.</em>',
-  'Pequenas ferramentas feitas à medida para as tarefas que lhe roubam tempo: orçamentos, marcações e o que mais fizer falta. Simples de usar, no computador ou no telemóvel.',
+  'Orçamentos, encomendas, marcações, preparação de obras: ferramentas à medida para pequenos negócios em Braga, desde 250 €. Experimente a demonstração.',
+  'ferramentas.html','ferramentas','Ferramentas','Feitas para a sua maneira de trabalhar.',
+  'Cada ferramenta resolve uma tarefa que lhe rouba tempo, com os seus preços, os seus nomes e a sua marca. Comece por experimentar esta, de uma carpintaria.',
   fcorpo,css='<link rel="stylesheet" href="assets/ferramentas.css">\n',js='<script src="assets/orcamento.js" defer></script>\n')
 print('ok')

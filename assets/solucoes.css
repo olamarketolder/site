@@ -1,0 +1,164 @@
+/* Marketolder · as soluções à medida (dez 2026)
+   Papelinhos escritos à mão → a ferramenta que os substitui, pousada num retalho de tecido aos quadrados. */
+@font-face{font-family:"Mao Um";font-display:swap;src:url(fonts/reenie-beanie.woff2) format("woff2")}
+@font-face{font-family:"Mao Dois";font-display:swap;src:url(fonts/la-belle-aurore.woff2) format("woff2")}
+@font-face{font-family:"Mao Tres";font-display:swap;src:url(fonts/nothing-you-could-do.woff2) format("woff2")}
+
+/* ----- Tecido (xadrez "tattersall", o forro dos casacos) ----- */
+.tecido{--t:#EFE9DA;--a:rgba(30,58,47,.72);--b:rgba(190,143,20,.8);--c1:rgba(30,58,47,.07);position:relative;isolation:isolate}
+/* O pano fica num ::before para ter a borda aos biquinhos, como as amostras de alfaiate, sem cortar o que está em cima */
+.tecido::before{content:"";position:absolute;inset:0;z-index:-1;background-color:var(--t);
+  background-image:
+    repeating-linear-gradient(45deg,rgba(255,255,255,.28) 0 1px,transparent 1px 3px),
+    repeating-linear-gradient(90deg,transparent 0 11px,var(--a) 11px 14px,transparent 14px 33px,var(--b) 33px 36px,transparent 36px 44px),
+    repeating-linear-gradient(0deg,transparent 0 11px,var(--a) 11px 14px,transparent 14px 33px,var(--b) 33px 36px,transparent 36px 44px),
+    repeating-linear-gradient(90deg,var(--c1) 0 25px,transparent 25px 44px),
+    repeating-linear-gradient(0deg,var(--c1) 0 25px,transparent 25px 44px);
+  --m:5px;
+  -webkit-mask:conic-gradient(from 135deg at top,#000 90deg,#0000 0) 50% 0/10px 51% repeat-x,conic-gradient(from -45deg at bottom,#000 90deg,#0000 0) 50% 100%/10px 51% repeat-x;
+  mask:conic-gradient(from 135deg at top,#000 90deg,#0000 0) 50% 0/10px 51% repeat-x,conic-gradient(from -45deg at bottom,#000 90deg,#0000 0) 50% 100%/10px 51% repeat-x}
+.t-madeira{--t:#EADFCB;--a:rgba(74,52,38,.6);--b:rgba(156,115,66,.6)}
+.t-talho{--t:#EFE4DA;--a:rgba(110,31,43,.6);--b:rgba(30,58,47,.45)}
+.t-salao{--t:#E6E8EA;--a:rgba(31,45,80,.6);--b:rgba(160,60,60,.5)}
+.t-obra{--t:#ECE7D3;--a:rgba(84,82,38,.6);--b:rgba(178,96,40,.55)}
+
+/* ----- Papelinhos ----- */
+.papel{position:relative;font-size:27px;line-height:1.12;color:#22418C;background:#FFFEFA;padding:18px 20px 20px;box-shadow:0 1px 1px rgba(0,0,0,.18),0 10px 18px -8px rgba(0,0,0,.42)}
+.papel p{text-wrap:wrap;margin:0}
+.m1{font-family:"Mao Um",cursive;font-size:32px;line-height:.95}
+.m2{font-family:"Mao Dois",cursive;-webkit-text-stroke:.3px currentColor}
+.m3{font-family:"Mao Tres",cursive;font-size:22px;line-height:1.35;-webkit-text-stroke:.3px currentColor}
+.papel u{text-decoration-thickness:2px;text-underline-offset:3px}
+.papel s{text-decoration-thickness:2px}
+.quadric{background-image:linear-gradient(rgba(70,110,170,.2) 1px,transparent 1px),linear-gradient(90deg,rgba(70,110,170,.2) 1px,transparent 1px);background-size:14px 14px}
+.amar{background:#F6DE7E;color:#26241d}
+.linhas{background-image:repeating-linear-gradient(transparent 0 28px,rgba(70,110,170,.28) 28px 29px)}
+.linhas.m3{line-height:29px;padding-top:13px}
+.rasgado{background:#E9DEC6;color:#3b3833;box-shadow:none;filter:drop-shadow(0 1px 1px rgba(0,0,0,.2)) drop-shadow(0 8px 8px rgba(0,0,0,.25));clip-path:polygon(0 0,100% 0,100% 94%,93% 98%,86% 94%,78% 99%,70% 95%,61% 100%,52% 95%,44% 99%,35% 94%,27% 98%,18% 95%,9% 100%,0 95%);padding-bottom:30px}
+
+/* ----- Topo da página inicial ----- */
+.inicio .h-topo{padding-bottom:clamp(56px,6vw,88px)}
+.inicio .h-topo .w{grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(36px,5.5vw,84px)}
+.inicio .h-topo h1{font-size:clamp(38px,4.7vw,62px);max-width:none;text-wrap:balance}
+.balcao{position:relative;height:clamp(470px,44vw,560px)}
+.balcao .papel{position:absolute}
+.balcao .p1{left:5%;top:5%;width:50%;transform:rotate(-3.5deg)}
+.balcao .p2{right:4%;top:13%;width:43%;transform:rotate(3deg)}
+.balcao .p3{left:9%;top:43%;width:47%;transform:rotate(2deg)}
+.balcao .p4{right:5%;top:51%;width:42%;transform:rotate(-2.5deg)}
+.etiqueta{position:absolute;left:8%;bottom:5%;background:var(--verde);color:var(--papel);padding:11px 18px 10px;text-align:center;box-shadow:0 1px 3px rgba(0,0,0,.35);transform:rotate(-1deg)}
+.etiqueta::before,.etiqueta::after{content:"";position:absolute;top:5px;bottom:5px;width:7px;background:repeating-linear-gradient(0deg,var(--amarelo) 0 2px,transparent 2px 5px)}
+.etiqueta::before{left:-4px}.etiqueta::after{right:-4px}
+.etiqueta b{display:block;font:400 13px/1.3 var(--caslon);letter-spacing:.26em;margin-right:-.26em;text-transform:uppercase}
+.etiqueta span{display:block;font:400 12.5px/1.4 var(--caslon);color:var(--amarelo)}
+
+/* ----- Os quatro exemplos ----- */
+.ex-int{max-width:44em}
+.ex{display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr);gap:clamp(32px,5.5vw,84px);align-items:center;padding-top:clamp(56px,7vw,100px)}
+.ex:nth-of-type(even) .ex-txt{order:2}
+.ex:nth-of-type(even){grid-template-columns:minmax(0,1.18fr) minmax(0,.82fr)}
+.ex h3{font-size:clamp(27px,2.7vw,37px);line-height:1.14;text-wrap:balance}
+.ex .oque{margin-top:18px;color:var(--pedra-txt)}
+.ex .quem-serve{margin-top:14px;font-size:15.5px;color:var(--pedra-txt)}
+.ex .quem-serve b{color:var(--verde);font-weight:600}
+.ex .mais{margin-top:18px}
+.retalho{position:relative;padding:clamp(76px,8vw,96px) clamp(16px,4vw,52px) clamp(24px,4vw,48px)}
+.retalho > .papel{position:absolute;top:-22px;left:22px;width:min(300px,76%);z-index:2;transform:rotate(-2.5deg)}
+.ex:nth-of-type(even) .retalho > .papel{left:auto;right:22px;transform:rotate(2deg)}
+@media (min-width:901px){.retalho{padding-top:104px}}
+
+/* ----- As ferramentas (cada uma com a cor do seu negócio) ----- */
+.app{--c:#4A3426;--cl:#F3EBDF;background:#FFFEFB;color:var(--tinta);box-shadow:0 1px 2px rgba(0,0,0,.2),0 20px 36px -18px rgba(0,0,0,.5);font-size:15px;line-height:1.45;max-width:520px;margin:0 auto}
+.t-talho .app{--c:#6E1F2B;--cl:#F6E9E6}.t-salao .app{--c:#1F2D50;--cl:#E7EAF1}.t-obra .app{--c:#54521F;--cl:#EFEDD9}
+.app-cab{display:flex;justify-content:space-between;align-items:baseline;gap:12px;background:var(--c);color:#fff;padding:13px 18px}
+.app-cab b{font-family:var(--serif);font-weight:400;font-size:18px}
+.app-cab span{font-size:13.5px;opacity:.85;text-align:right}
+.app-c{padding:18px}
+.app button{font:500 15px var(--sans);color:var(--c);background:#fff;border:1px solid var(--c);min-height:44px;padding:0 14px;cursor:pointer;border-radius:0}
+.app button:hover{background:var(--cl)}
+.app button[aria-pressed=true],.app .cheio{background:var(--c);color:#fff}
+.app .cheio:hover{filter:brightness(1.15)}
+.app button:disabled{color:#77736a;border-color:#d8d4ca;background:#f4f2ec;cursor:default;text-decoration:line-through}
+.app :focus-visible{outline:3px solid var(--amarelo);outline-offset:2px}
+.app label,.app .rotulo{display:block;font-size:14px;color:var(--pedra-txt)}
+.app .fila{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+.app .fila > *{flex:1 1 auto}
+.app input[type=range]{width:100%;height:36px;accent-color:var(--c);cursor:pointer;margin:0}
+.par-l{display:flex;justify-content:space-between;gap:14px;align-items:baseline}
+.par-l output{font-weight:600;color:var(--c);font-variant-numeric:tabular-nums}
+.contas{list-style:none;margin-top:14px;border-top:1px solid var(--c)}
+.contas li{display:flex;justify-content:space-between;gap:14px;padding:9px 0;border-bottom:1px solid #e6e2d8;font-variant-numeric:tabular-nums}
+.tot{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding-top:14px;color:var(--c)}
+.tot b{font-family:var(--serif);font-weight:400;font-size:30px;line-height:1;font-variant-numeric:lining-nums tabular-nums}
+.enc{list-style:none}
+.enc li{display:grid;grid-template-columns:52px minmax(0,1fr) auto;gap:12px;align-items:center;padding:10px 0;border-bottom:1px solid #e6e2d8}
+.enc .h{font-weight:600;color:var(--c);font-variant-numeric:tabular-nums}
+.enc b{display:block;font-weight:600}
+.enc small{font-size:14px;color:var(--pedra-txt)}
+.enc .feita b,.enc .feita small{text-decoration:line-through;color:#77736a}
+.enc button{min-width:92px}
+.enc .nova{background:var(--cl);margin:0 -10px;padding-left:10px;padding-right:10px}
+.prep{background:var(--cl);padding:12px 14px;margin-bottom:8px;font-size:15px}
+.prep b{color:var(--c)}
+.app .largo{width:100%;margin-top:14px}
+.horas{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:8px}
+.horas button{padding:0;font-variant-numeric:tabular-nums}
+.bloco{margin-top:18px}
+.dia{list-style:none;margin-top:8px;border-top:1px solid var(--c)}
+.dia li{display:grid;grid-template-columns:128px minmax(0,1fr);gap:12px;padding:8px 0;border-bottom:1px solid #e6e2d8;font-variant-numeric:tabular-nums}
+.dia .nova{background:var(--cl);font-weight:600;color:var(--c)}
+.lev{list-style:none;margin-top:14px;border-top:1px solid var(--c)}
+.lev label{display:grid;grid-template-columns:24px minmax(0,1fr) auto;gap:12px;align-items:center;min-height:46px;border-bottom:1px solid #e6e2d8;color:var(--tinta);font-size:15px;cursor:pointer}
+.lev input{width:20px;height:20px;accent-color:var(--c)}
+.lev b{font-weight:600;color:var(--c);font-variant-numeric:tabular-nums}
+.lev :checked ~ span{text-decoration:line-through;color:#77736a}
+.app .estado{margin-top:14px;font-weight:500;color:var(--c)}
+.ex-nota{margin-top:clamp(36px,4vw,56px);font-size:14.5px;color:var(--pedra-txt);max-width:46em}
+
+/* ----- O papelinho em branco ----- */
+.branco .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(36px,6vw,96px);align-items:center}
+.branco .cx p{margin-top:1em;color:rgba(247,245,240,.82);max-width:32em}
+.bilhete{padding:22px 24px 20px;transform:rotate(1.2deg)}
+.bilhete label{display:block;font:500 15px/1.4 var(--sans);color:#4d4a43;-webkit-text-stroke:0;margin-bottom:6px}
+.bilhete textarea{display:block;width:100%;height:203px;resize:vertical;border:0;background:repeating-linear-gradient(transparent 0 28px,rgba(70,110,170,.32) 28px 29px) local;font:22px/29px "Mao Tres",cursive;-webkit-text-stroke:.3px currentColor;color:#22418C;padding:0 2px;border-radius:0}
+.bilhete textarea::placeholder{color:#5e73a8;opacity:1}
+.bilhete textarea:focus-visible{outline:2px solid var(--amarelo);outline-offset:6px}
+.bilhete .ms{display:inline-block;margin-top:18px;font:500 17px/1.5 var(--sans);-webkit-text-stroke:0;color:var(--verde)}
+
+/* ----- Marketing, um dos serviços ----- */
+.mkt{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(32px,6vw,96px);align-items:start}
+.mkt .lead{margin-top:0}
+.linhas-t{border-top:1px solid var(--verde);list-style:none}
+.linhas-t li{padding:18px 0;border-bottom:1px solid var(--linha);color:var(--pedra-txt)}
+.linhas-t b{display:block;font-family:var(--serif);font-weight:400;font-size:clamp(20px,1.7vw,23px);color:var(--verde);margin-bottom:3px}
+.mkt .mais{margin-top:24px}
+.simb-g .prova{justify-self:start;max-width:330px}
+
+/* ----- Página das ferramentas: por ofício ----- */
+.oficios{margin-top:clamp(32px,4vw,52px);border-top:1px solid var(--verde)}
+.oficios div{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.1fr) minmax(0,1.3fr);gap:8px clamp(20px,3.5vw,52px);padding:20px 0;border-bottom:1px solid var(--linha);align-items:baseline}
+.oficios dt{font-family:var(--serif);font-size:clamp(20px,1.7vw,24px);color:var(--verde)}
+.oficios dd{color:var(--pedra-txt)}
+.oficios dd.m1{color:#22418C;font-size:28px;line-height:1}
+
+@media (max-width:900px){
+  .inicio .h-topo .w{grid-template-columns:minmax(0,1fr)}
+  .inicio .balcao{order:2;height:470px;max-width:520px;width:100%;margin:0 auto}
+  .ex,.ex:nth-of-type(even),.branco .w,.mkt{grid-template-columns:minmax(0,1fr)}
+  .ex:nth-of-type(even) .ex-txt{order:0}
+  .ex{gap:52px}
+  .oficios div{grid-template-columns:minmax(0,1fr);gap:6px}
+}
+@media (max-width:480px){
+  .balcao .p1{left:3%;width:55%}.balcao .p2{right:2%;top:15%;width:45%}.balcao .p3{left:3%;width:52%;top:43%}.balcao .p4{right:2%;top:52%;width:45%}
+  .balcao .papel{padding:13px 13px 16px}
+  .balcao .m1{font-size:26px}.balcao .m2{font-size:22px}.balcao .m3{font-size:18px}
+  .retalho{margin:0 -24px}
+  .app-c{padding:16px 14px}
+  .app-cab{padding:12px 14px}
+  .enc li{grid-template-columns:46px minmax(0,1fr) auto;gap:8px}
+  .enc button{min-width:80px;padding:0 8px}
+  .retalho{padding-top:92px}
+  .retalho > .papel{width:min(320px,84%)}
+}
+@media (max-width:480px){.carta a{flex-wrap:wrap}.carta b{white-space:normal}}
