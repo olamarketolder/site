@@ -1,5 +1,5 @@
-Fontes alojadas neste site, ambas sob a SIL Open Font License 1.1 (https://openfontlicense.org):
-- Cormorant Garamond, de Christian Thalmann (Catharsis Fonts)
-- Inter, de Rasmus Andersson
-Ficheiros obtidos do Google Fonts (subconjunto latino, fontes variáveis).
-- Reenie Beanie, La Belle Aurore e Nothing You Could Do (letra manuscrita dos papelinhos), também sob a SIL Open Font License 1.1
+Fontes alojadas neste site, todas sob a SIL Open Font License 1.1 (https://openfontlicense.org):
+- Young Serif (títulos)
+- Libre Franklin (texto)
+- Libre Caslon Text (logótipo e bordados; cópia em tools/ para gerar os pontos)
+Ficheiros obtidos do Google Fonts (subconjunto latino).
