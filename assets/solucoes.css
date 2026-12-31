@@ -171,6 +171,8 @@
 .precos-t{margin-top:clamp(40px,5vw,60px)}
 .precos-t + .precos{margin-top:18px}
 .precos-t + .precos div{grid-template-columns:minmax(0,.8fr) minmax(0,1.3fr) 230px}
+.precos .v small,.ferr-lista .pv small{display:block;font-size:.94em;font-weight:400;margin-top:2px}
+.ferr-lista.tabela .pv{text-align:right}
 .precos-t + .precos .v{text-align:right}
 .ferr-lista.tabela li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 24px;align-items:baseline;padding:22px 0}
 .ferr-lista.tabela h3{margin:0;font-size:clamp(20px,1.8vw,25px)}
@@ -178,5 +180,5 @@
 .ferr-lista.tabela .pv{margin:0;grid-column:2;grid-row:1;font-size:16px;white-space:nowrap}
 .ferr-lista.tabela p:not(.pv){grid-column:1/-1}
 @media (max-width:900px){.precos-t + .precos div{grid-template-columns:minmax(0,1fr) auto}}
-@media (max-width:480px){.ferr-lista.tabela li{grid-template-columns:minmax(0,1fr)}.ferr-lista.tabela .pv{grid-column:1;grid-row:auto}
+@media (max-width:480px){.ferr-lista.tabela li{grid-template-columns:minmax(0,1fr)}.ferr-lista.tabela .pv{grid-column:1;grid-row:auto;text-align:left}
   .precos-t + .precos div{grid-template-columns:minmax(0,1fr)}.precos-t + .precos .v{text-align:left}.precos-t + .precos dd:not(.v){grid-row:auto}}
