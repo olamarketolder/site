@@ -63,9 +63,8 @@ servicos=f'''<section aria-labelledby="t-planos">
     <div>
       <h2 id="t-rep">Vou ao seu negócio fotografar e filmar</h2>
       <p>Ninguém escolhe uma oficina ou um restaurante por uma imagem igual a todas as outras. As pessoas querem ver a sua casa, as suas mãos e quem as vai atender.</p>
-      <p>Por isso vou aí, num dia normal de trabalho, e mostro o que se faz de verdade. Faz parte dos planos Presença+ e Crescimento, e também se pode pedir à parte.</p>
-      <p class="preco-s"><b>Desde 120 €</b> <span>uma reportagem, à parte</span></p>
-      <a class="ms" href="pedido.html#reportagem">Pedir uma reportagem</a>
+      <p>Por isso vou aí, num dia normal de trabalho, e mostro o que se faz de verdade. Está incluído nos planos Presença+ e Crescimento.</p>
+      <a class="ms" href="#p1">Ver os planos</a>
     </div>
     <div class="retalho tecido" role="img" aria-label="Papelinho com o plano de uma reportagem: filmar a soldadura, retrato da equipa, a fachada e as mãos a trabalhar.">
       <div class="papel m3 linhas"><p>Quinta, 10h, serralharia<br>filmar a soldadura<br>retrato da equipa<br>fachada, com boa luz<br>as mãos a trabalhar!</p></div>
