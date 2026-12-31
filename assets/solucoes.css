@@ -162,3 +162,21 @@
   .retalho > .papel{width:min(320px,84%)}
 }
 @media (max-width:480px){.carta a{flex-wrap:wrap}.carta b{white-space:normal}}
+
+/* Preços "desde" */
+.custa{margin-top:14px;font-size:16px;color:var(--tinta)}
+.custa b{font-weight:600;color:var(--verde);white-space:nowrap}
+.h-topo .ms3{margin-top:26px;padding-top:18px;border-top:1px solid rgba(247,245,240,.2);font-size:16px;color:rgba(247,245,240,.82)}
+.ms3 a{color:var(--papel);text-decoration:underline;text-decoration-color:var(--amarelo);text-decoration-thickness:2px;text-underline-offset:.3em}
+.precos-t{margin-top:clamp(40px,5vw,60px)}
+.precos-t + .precos{margin-top:18px}
+.precos-t + .precos div{grid-template-columns:minmax(0,.8fr) minmax(0,1.3fr) 230px}
+.precos-t + .precos .v{text-align:right}
+.ferr-lista.tabela li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 24px;align-items:baseline;padding:22px 0}
+.ferr-lista.tabela h3{margin:0;font-size:clamp(20px,1.8vw,25px)}
+.ferr-lista.tabela h3 a{text-decoration:none}.ferr-lista.tabela h3 a:hover{text-decoration:underline;text-decoration-color:var(--amarelo);text-underline-offset:.25em}
+.ferr-lista.tabela .pv{margin:0;grid-column:2;grid-row:1;font-size:16px;white-space:nowrap}
+.ferr-lista.tabela p:not(.pv){grid-column:1/-1}
+@media (max-width:900px){.precos-t + .precos div{grid-template-columns:minmax(0,1fr) auto}}
+@media (max-width:480px){.ferr-lista.tabela li{grid-template-columns:minmax(0,1fr)}.ferr-lista.tabela .pv{grid-column:1;grid-row:auto}
+  .precos-t + .precos div{grid-template-columns:minmax(0,1fr)}.precos-t + .precos .v{text-align:left}.precos-t + .precos dd:not(.v){grid-row:auto}}

@@ -47,8 +47,11 @@ servicos=f'''<section aria-labelledby="t-planos">
 
     <div class="extras-t rv"><h3>Falta-lhe tempo, e não clientes?</h3><p>Então talvez precise de uma ferramenta à medida.</p></div>
     <ul class="carta rv">
-      <li><a href="ferramentas.html"><span>Ferramenta à medida</span><b>desde 250 € + mensalidade desde 25 €</b></a></li>
-      <li><a href="pedido.html#agendamento"><span>Agendamento online</span><b>50 € + 20 €/mês</b></a></li>
+      <li><a href="ferramentas.html#precos"><span>Orçamentos</span><b>desde 250 € + 25 €/mês</b></a></li>
+      <li><a href="ferramentas.html#precos"><span>Marcações</span><b>desde 250 € + 25 €/mês</b></a></li>
+      <li><a href="ferramentas.html#precos"><span>Encomendas</span><b>desde 450 € + 35 €/mês</b></a></li>
+      <li><a href="ferramentas.html#precos"><span>Preparação de obra</span><b>desde 450 € + 35 €/mês</b></a></li>
+      <li><a href="ferramentas.html#precos"><span>Outra à medida</span><b>desde 250 € + 25 €/mês</b></a></li>
     </ul>
     <p class="mais rv"><a href="ferramentas.html#demo">Experimentar a demonstração de orçamentos <span aria-hidden="true">→</span></a></p>
   </div>

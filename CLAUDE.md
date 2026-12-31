@@ -12,7 +12,7 @@ Este repositório é o site da **Marketolder**, uma marca de serviços de market
 ## Marca
 - **Nome:** Marketolder (escreve-se assim, sem H). No logótipo, em maiúsculas espaçadas: MARKETOLDER.
 - **Assinatura (desde 20 dez 2026):** "Feito à medida para pequenos negócios" (substitui "Marketing para pequenos negócios").
-- **O que somos (decisão do dono, 31 dez 2026):** o serviço principal são **soluções à medida** que poupam tempo ao cliente (orçamentos, encomendas, marcações, preparação de obra, o que fizer falta). **O marketing é um dos serviços, não o principal.** Explica-se sempre com exemplos concretos, nunca com "soluções personalizadas" em abstrato.
+- **O que somos (decisão do dono, 31 dez 2026):** o serviço principal são **soluções à medida** que poupam tempo ao cliente (orçamentos, encomendas, marcações, preparação de obra, o que fizer falta). **O marketing é um dos serviços, não o principal,** mas continua a ser a porta de entrada: tem de se encontrar logo no topo. Explica-se sempre com exemplos concretos, nunca com "soluções personalizadas" em abstrato.
 - **Frase do topo (proposta, por confirmar pelo dono):** "Diga-me o que lhe rouba tempo. Faço-lhe a ferramenta à medida." Fala o Luís, na 1.ª pessoa do singular, em todo o site.
 - **Pagamento das ferramentas (sempre igual):** um valor de criação e uma mensalidade (manutenção, atualizações e apoio). Ficam alojadas em marketolder.pt e o cliente entra com um código. **Não prometer no site que o acesso é seguro ou privado** enquanto o código for verificado só no navegador.
 - Não mostrar no site o caso da ferramenta feita para um cliente (nem anonimizado) até o dono decidir.
@@ -70,9 +70,8 @@ O fundador é licenciado em Marketing, recebeu **prémios de mérito como melhor
 - Newsletter mensal: 20 €/mês
 
 **Ferramentas para o seu negócio (página `ferramentas.html`, desde 4 dez 2026)**
-- Software de orçamentos / ferramenta à medida: desde 250 € + mensalidade desde 25 € (decisão do dono, 20 dez 2026; substitui "desde 150 € + 25 €/mês")
-- Agendamento online: 50 € (configuração) + 20 €/mês; incluído no Crescimento (decisão do dono, 13 nov 2026; ferramenta própria a construir quando houver o primeiro pedido)
-- Outra ferramenta à medida: proposta sem compromisso
+- O dono quer um preço "desde" em tudo (31 dez 2026). **Valores propostos, por confirmar pelo dono:** orçamentos, marcações e outra ferramenta à medida desde 250 € + 25 €/mês; encomendas e preparação de obra desde 450 € + 35 €/mês.
+- O antigo "Agendamento online" (50 € + 20 €/mês) saiu do esboço do site por contradizer o preço das marcações (por confirmar). Continua incluído no plano Crescimento.
 - A página tem uma demonstração a funcionar (`assets/orcamento.js`) com a **Três Anéis**, carpintaria fictícia do Reel do logótipo: manter sempre "Exemplo ilustrativo" e a nota de empresa e preços fictícios.
 - Regra interna do dono: as ferramentas só se vendem a quem tem um plano mensal de marketing, mas isto **não se escreve no site** (nem o contrário: não dizer que se podem pedir sem plano).
 
