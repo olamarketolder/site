@@ -70,7 +70,7 @@ O fundador é licenciado em Marketing, recebeu **prémios de mérito como melhor
 - Newsletter mensal: 20 €/mês
 
 **Ferramentas para o seu negócio (página `ferramentas.html`, desde 4 dez 2026)**
-- O dono quer um preço "desde" em tudo (31 dez 2026). **Valores decididos pelo dono:** orçamentos, marcações, preparação de obra e outras ferramentas desde 250 € + 25 €/mês; encomendas desde 350 € + 30 €/mês. Junto de cada preço, dizer que a criação se paga uma só vez.
+- O dono quer um preço "desde" em tudo (31 dez 2026). **Valores decididos pelo dono:** todas as ferramentas, sem exceção, desde 250 € de criação + 25 €/mês. Junto de cada preço, dizer que a criação se paga uma só vez.
 - O antigo "Agendamento online" (50 € + 20 €/mês) saiu do esboço do site por contradizer o preço das marcações (por confirmar). Continua incluído no plano Crescimento.
 - A página tem uma demonstração a funcionar (`assets/orcamento.js`) com a **Três Anéis**, carpintaria fictícia do Reel do logótipo: manter sempre "Exemplo ilustrativo" e a nota de empresa e preços fictícios.
 - Regra interna do dono: as ferramentas só se vendem a quem tem um plano mensal de marketing, mas isto **não se escreve no site** (nem o contrário: não dizer que se podem pedir sem plano).
